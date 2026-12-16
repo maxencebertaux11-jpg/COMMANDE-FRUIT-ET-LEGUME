@@ -1,5 +1,5 @@
 {
-  "version": "0.3.9",
-  "fichier": "commande-fel-0.3.9.asar",
-  "notes": "« − » jusqu'à 0 efface la saisie. Message clair quand B to Bio ne répond pas."
+  "version": "0.3.10",
+  "fichier": "commande-fel-0.3.10.asar",
+  "notes": "Correction de l'affichage quand B to Bio demande la connexion."
 }
