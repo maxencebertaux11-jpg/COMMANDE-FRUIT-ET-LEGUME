@@ -1,5 +1,5 @@
 {
-  "version": "0.3.5",
-  "fichier": "commande-fel-0.3.5.asar",
-  "notes": "Import des stat articles par semaine, conditions d'utilisation, mises à jour en un clic"
+  "version": "0.3.6",
+  "fichier": "commande-fel-0.3.6.asar",
+  "notes": "Nouveau logo. Correction : l'appli installée s'ouvre de nouveau (aucune fenêtre ne s'affichait en 0.3.5)."
 }
