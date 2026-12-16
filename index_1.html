@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commande FEL</title>
+<meta name="claude:search" content="Site de présentation et de téléchargement de Commande FEL, une application de bureau qui calcule la commande de fruits et légumes d'un magasin bio et remplit le bon de commande en ligne. Mise en page épurée, blanche et bleu nuit, avec de vraies captures de l'application, la précision mesurée de la prévision et les boutons de téléchargement Mac et Windows. Landing page, site produit.">
+<meta name="description" content="Commande FEL calcule la commande de fruits et légumes à partir du stock et des ventes, puis remplit B to Bio. Pour Mac et Windows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--nuit:#013470;--bleu:#034EA2;--jaune:#FFD200;--bg:light-dark(#ffffff,#0b1626);--sol:light-dark(#f4f6f9,#111f33);--ink:light-dark(#0d1b2e,#e8eef6);--doux:light-dark(#566479,#9fb0c6);--trait:light-dark(#e3e8ef,#22344d);--titre:light-dark(#013470,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Inter,system-ui,sans-serif;color:var(--titre);margin:0}
+h1,h2{font-family:Michroma,"Eurostile Extended","Arial Black",sans-serif;font-weight:400;letter-spacing:0}
+h3{font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(22px,2.5vw,32px);line-height:1.25;max-width:24ch}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding:clamp(64px,9vw,128px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 15.5px Inter,sans-serif;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--bleu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:28px;height:64px}
+.marque{display:flex;align-items:center;gap:12px;font:400 15px Michroma,sans-serif;color:var(--titre);text-decoration:none;margin-right:auto}
+.marque i{width:12px;height:12px;background:var(--jaune);box-shadow:5px 5px 0 var(--bleu)}
+nav a.lien{font-size:14.5px;color:var(--doux);text-decoration:none}
+nav a.lien:hover{color:var(--ink)}
+nav .btn{min-height:38px;padding:0 16px;font-size:14px;background:var(--nuit);color:#fff}
+@media(max-width:720px){nav a.lien{display:none}}
+</style>
+<nav>
+  <div class="in">
+    <a class="marque" href="#haut"><i aria-hidden="true"></i>Commande FEL</a>
+    <a class="lien" href="#fonctionnement">Fonctionnement</a>
+    <a class="lien" href="#precision">Précision</a>
+    <a class="lien" href="#securite">Sécurité</a>
+    <a class="btn" href="#telecharger">Télécharger</a>
+  </div>
+</nav>
+
+<style>
+.hero{padding-bottom:0;position:relative;--bande:clamp(110px,14vw,190px)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--bande);background:var(--nuit);z-index:-1}
+.hero .in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.hero .texte{padding-bottom:calc(var(--bande) + clamp(40px,5vw,72px))}
+.hero .pour{font-size:15px;color:var(--doux);margin-bottom:22px}
+.hero h1{font-size:clamp(26px,3.3vw,42px);line-height:1.22;max-width:16ch}
+.hero .chapo{font-size:clamp(17px,1.5vw,19px);color:var(--doux);margin:24px 0 34px;max-width:46ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.plein{background:var(--nuit);color:#fff}
+.plein:hover{background:var(--bleu)}
+.trait{border-color:var(--trait);color:var(--ink)}
+.trait:hover{border-color:var(--doux)}
+.fenetre{border-radius:10px 10px 0 0;overflow:hidden;border:1px solid var(--trait);border-bottom:0;background:#fff;box-shadow:0 30px 80px -20px rgba(1,30,70,.35)}
+.fenetre .barre{display:flex;gap:7px;padding:11px 14px;background:#eef1f5;border-bottom:1px solid #e1e6ed}
+.fenetre .barre span{width:11px;height:11px;border-radius:50%;background:#d3d9e1}
+.fenetre img{width:100%;height:auto;aspect-ratio:1120/1180;object-fit:cover;object-position:top}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .texte{padding-bottom:0}.hero{--bande:120px}.fenetre{max-width:520px;margin:0 auto;width:100%}}
+</style>
+<header class="band hero" id="haut">
+  <div class="in">
+    <div class="texte">
+      <p class="pour">Pour les rayons fruits et légumes des magasins bio</p>
+      <h1>La commande fruits et légumes, calculée sur vos ventes</h1>
+      <p class="chapo">Vous comptez le stock. Commande FEL calcule ce qu'il faut commander pour chaque produit, l'explique, puis remplit B to Bio à votre place.</p>
+      <div class="actions">
+        <a class="btn plein" href="#telecharger">Télécharger l'appli</a>
+        <a class="btn trait" href="#fonctionnement">Voir le fonctionnement</a>
+      </div>
+    </div>
+    <div class="fenetre">
+      <div class="barre" aria-hidden="true"><span></span><span></span><span></span></div>
+      <img src="commande.jpg" width="1120" height="1666" alt="L'écran Commande de l'appli : chaque produit avec sa quantité suggérée, l'explication du calcul pour les champignons, et le bouton Valider et remplir B to Bio.">
+    </div>
+  </div>
+</header>
+
+<style>
+.fonct .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.capture{border:1px solid var(--trait);border-radius:10px;overflow:hidden;background:#fff}
+.capture img{width:100%;height:auto;aspect-ratio:1120/1300;object-fit:cover;object-position:top}
+.fonct h2{margin-bottom:36px}
+.etapes{list-style:none;margin:0;padding:0}
+.etapes li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;padding:24px 0;border-top:1px solid var(--trait)}
+.etapes li:last-child{border-bottom:1px solid var(--trait)}
+.etapes h3{font-size:19px;font-weight:700}
+.etapes p{color:var(--doux)}
+@media(max-width:860px){.fonct .in{grid-template-columns:minmax(0,1fr)}.capture{order:2;max-width:520px}}
+@media(max-width:520px){.etapes li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band fonct" id="fonctionnement">
+  <div class="in">
+    <div class="capture">
+      <img src="stock.jpg" width="1120" height="1666" loading="lazy" alt="L'écran Stock : la liste des produits en rayon, les quantités tapées en vert, la recherche en haut.">
+    </div>
+    <div>
+      <h2>Trois étapes, et plus aucun calcul de tête</h2>
+      <ol class="etapes">
+        <li><h3>Compter</h3><p>On tape seulement ce qui reste, au demi-colis près. Un champ vide vaut zéro, Entrée passe au produit suivant, et la liste ne montre que ce qui est en rayon.</p></li>
+        <li><h3>Vérifier</h3><p>Chaque quantité suggérée s'explique en une ligne : ventes habituelles, stock, ce qui est déjà en route, météo des jours à couvrir. On ajuste si besoin.</p></li>
+        <li><h3>Envoyer</h3><p>L'appli remplit la mercuriale de B to Bio, puis relit la page pour vérifier chaque ligne. Le clic sur « Commander » reste le vôtre.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.precision{background:var(--nuit);color:#d6e0ee}
+.precision h2{color:#fff}
+.precision .haut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.precision .chiffre{font:400 clamp(64px,9vw,118px)/1 Michroma,sans-serif;color:var(--jaune)}
+.precision .legende{margin-top:14px;max-width:34ch}
+.comparaison{margin-top:56px;display:grid;gap:18px}
+.comparaison div{display:grid;grid-template-columns:15em minmax(0,1fr) 3.5em;gap:20px;align-items:center;font-size:15px}
+.comparaison b{display:block;height:8px;background:#3b5a86}
+.comparaison .nous b{background:var(--jaune)}
+.comparaison .nous{color:#fff;font-weight:600}
+.comparaison span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.precision small{display:block;margin-top:22px;font-size:13.5px;color:#9fb3cf}
+.sources{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:80px;padding-top:40px;border-top:1px solid #23497e}
+.sources h3{color:#fff;font-size:17px;margin-bottom:8px}
+.sources p{font-size:15px}
+@media(max-width:960px){.sources{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.precision .haut{grid-template-columns:minmax(0,1fr)}.comparaison div{grid-template-columns:minmax(0,1fr) 3.5em}.comparaison div b{grid-column:1/-1;grid-row:2}}
+@media(max-width:520px){.sources{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band precision" id="precision">
+  <div class="in">
+    <div class="haut">
+      <h2>Une prévision trois fois plus juste que le cadencier</h2>
+      <div>
+        <div class="chiffre">17 %</div>
+        <p class="legende">d'écart médian entre les ventes prévues et les ventes réelles, avec les ventes de caisse.</p>
+      </div>
+    </div>
+    <div class="comparaison">
+      <div><span>Cadencier tel quel</span><b style="width:100%"></b><span>52 %</span></div>
+      <div><span>Historique corrigé</span><b style="width:67%"></b><span>35 %</span></div>
+      <div class="nous"><span>Avec les ventes de caisse</span><b style="width:33%"></b><span>17 %</span></div>
+    </div>
+    <small>Mesuré sur l'historique d'un magasin, semaines 4 à 50 de 2026. Plus l'écart est petit, plus la prévision tombe juste.</small>
+    <div class="sources">
+      <div><h3>Cinq semaines de ventes</h3><p>Les plus récentes pèsent le plus. Une semaine mal saisie est écartée au lieu de fausser la moyenne.</p></div>
+      <div><h3>La météo</h3><p>Prévisions sur les jours que la livraison doit couvrir, avec un effet plafonné.</p></div>
+      <div><h3>Une marge par produit</h3><p>Au plus juste pour le fragile, un peu d'avance pour ce qui se garde.</p></div>
+      <div><h3>Les ventes de caisse</h3><p>L'export de la semaine est importé seul dès qu'il arrive, puis mis à la corbeille.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.securite .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,7vw,110px)}
+.securite .intro{color:var(--doux);margin-top:20px;max-width:38ch}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.points div{padding:24px 0;border-top:1px solid var(--trait)}
+.points h3{font-size:17px;margin-bottom:6px}
+.points p{color:var(--doux);font-size:15.5px}
+@media(max-width:860px){.securite .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.points{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band securite" id="securite">
+  <div class="in">
+    <div>
+      <h2>Toute l'équipe, et vous gardez la main</h2>
+      <p class="intro">Chacun se connecte avec son propre compte, créé par la ou le responsable du magasin. Le journal garde la trace de qui a compté, validé ou envoyé.</p>
+    </div>
+    <div class="points">
+      <div><h3>Jamais de clic sur « Commander »</h3><p>L'appli remplit et vérifie. L'envoi de la commande reste un geste humain.</p></div>
+      <div><h3>Aucun mot de passe gardé</h3><p>Ni celui de B to Bio, ni celui de la caisse. Vous vous connectez vous-même.</p></div>
+      <div><h3>Chaque magasin chez lui</h3><p>Un magasin ne voit que ses stocks, ses commandes et ses ventes. La base de données l'impose.</p></div>
+      <div><h3>Données hébergées en France</h3><p>Le serveur commun est à Paris. La caisse est lue, jamais modifiée.</p></div>
+      <div><h3>Marche sans internet</h3><p>Ce qui est saisi hors ligne part dès que le réseau revient.</p></div>
+      <div><h3>Rôles distincts</h3><p>Le responsable gère l'équipe et lit le journal. L'équipier compte et commande, sans rien supprimer.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dl{background:var(--sol);border-top:1px solid var(--trait)}
+.dl .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px)}
+.dl .intro{color:var(--doux);margin-top:20px;max-width:40ch}
+.plateformes{display:grid;gap:12px;align-content:start}
+.plateforme{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:22px 24px;background:var(--bg);border:1px solid var(--trait);border-radius:8px}
+.plateforme h3{font-size:19px}
+.plateforme p{color:var(--doux);font-size:14.5px;grid-column:1}
+.plateforme .btn{grid-row:1/3;grid-column:2}
+.plateforme.bientot .btn{background:transparent;border-color:var(--trait);color:var(--doux);pointer-events:none}
+.install{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding-top:40px;border-top:1px solid var(--trait)}
+.install h3{font-size:16px;margin-bottom:10px}
+.install ol{margin:0;padding-left:20px;color:var(--doux);font-size:15px}
+.install li{margin:5px 0}
+@media(max-width:860px){.dl .in,.install{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.plateforme{grid-template-columns:minmax(0,1fr)}.plateforme .btn{grid-row:auto;grid-column:1;margin-top:12px}}
+</style>
+<section class="band dl" id="telecharger">
+  <div class="in">
+    <div>
+      <h2>Télécharger Commande FEL</h2>
+      <p class="intro">Installez l'appli sur l'ordinateur du rayon, connectez-vous avec le compte que votre responsable vous a créé, et comptez.</p>
+    </div>
+    <div class="plateformes">
+      <div class="plateforme"><h3>Mac</h3><p>Puce Apple, M1 et suivantes · <span data-v="mac"></span></p><a class="btn plein" id="dl-mac" href="#telecharger">Télécharger</a></div>
+      <div class="plateforme"><h3>Windows</h3><p>Windows 10 ou 11, 64 bits · <span data-v="windows"></span></p><a class="btn plein" id="dl-windows" href="#telecharger">Télécharger</a></div>
+      <div class="plateforme bientot"><h3>Tablette Android</h3><p>Compter en rayon et commander depuis la réserve.</p><span class="btn">Bientôt</span></div>
+    </div>
+    <div class="install">
+      <div>
+        <h3>Première ouverture sur Mac</h3>
+        <ol><li>Ouvrez le fichier téléchargé et glissez Commande FEL dans Applications.</li><li>Au premier lancement, le Mac bloque l'appli. Ouvrez Réglages Système, Confidentialité et sécurité.</li><li>Cliquez sur « Ouvrir quand même ». Cela ne se fait qu'une fois.</li></ol>
+      </div>
+      <div>
+        <h3>Première ouverture sur Windows</h3>
+        <ol><li>Clic droit sur le fichier téléchargé, « Extraire tout », puis ouvrez Commande FEL.exe.</li><li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires ».</li><li>Puis sur « Exécuter quand même ». Cela ne se fait qu'une fois.</li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:32px max(5vw,16px);border-top:1px solid var(--trait);font-size:14px;color:var(--doux)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer b{color:var(--titre);font:400 13px Michroma,sans-serif}
+</style>
+<footer>
+  <div class="in">
+    <b>Commande FEL</b>
+    <span>Outil indépendant, conçu dans un magasin pour les rayons fruits et légumes. Il n'est pas édité par Biocoop.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const base = 'https://github.com/maxencebertaux11-jpg/COMMANDE-FRUIT-ET-LEGUME/releases/latest/download/';
+  const fichiers = { mac: 'Commande-FEL-Mac.zip', windows: 'Commande-FEL-Windows.zip' };
+  const version = '0.3.2';
+  for (const [nom, f] of Object.entries(fichiers)) {
+    document.getElementById('dl-' + nom).href = base + f;
+    document.querySelector(`[data-v="${nom}"]`).textContent = 'version ' + version;
+  }
+}
+</script>
+</body>
+</html>
