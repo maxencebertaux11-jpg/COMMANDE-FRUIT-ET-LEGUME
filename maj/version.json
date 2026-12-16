@@ -1,5 +1,5 @@
 {
-  "version": "0.3.10",
-  "fichier": "commande-fel-0.3.10.asar",
-  "notes": "Correction de l'affichage quand B to Bio demande la connexion."
+  "version": "0.3.11",
+  "fichier": "commande-fel-0.3.11.asar",
+  "notes": "Stock et commande en plein écran, sur 3 colonnes ; B to Bio s'affiche à droite seulement à l'étape 3 ou en cliquant sur « Afficher »"
 }
