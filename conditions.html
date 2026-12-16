@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions d'utilisation · Commande FEL</title>
+
+<meta name="description" content="Conditions d'utilisation et licence de Commande FEL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--nuit:#013470;--bleu:#034EA2;--jaune:#FFD200;--bg:light-dark(#ffffff,#0b1626);--sol:light-dark(#f4f6f9,#111f33);--ink:light-dark(#0d1b2e,#e8eef6);--doux:light-dark(#566479,#9fb0c6);--trait:light-dark(#e3e8ef,#22344d);--titre:light-dark(#013470,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Inter,system-ui,sans-serif;color:var(--titre);margin:0}
+h1,h2{font-family:Michroma,"Eurostile Extended","Arial Black",sans-serif;font-weight:400;letter-spacing:0}
+h3{font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(22px,2.5vw,32px);line-height:1.25;max-width:24ch}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding:clamp(64px,9vw,128px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 15.5px Inter,sans-serif;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--bleu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:28px;height:64px}
+.marque{display:flex;align-items:center;gap:12px;font:400 15px Michroma,sans-serif;color:var(--titre);text-decoration:none;margin-right:auto}
+.marque i{width:12px;height:12px;background:var(--jaune);box-shadow:5px 5px 0 var(--bleu)}
+nav a.lien{font-size:14.5px;color:var(--doux);text-decoration:none}
+nav a.lien:hover{color:var(--ink)}
+nav .btn{min-height:38px;padding:0 16px;font-size:14px;background:var(--nuit);color:#fff}
+@media(max-width:720px){nav a.lien{display:none}}
+</style>
+<nav>
+  <div class="in">
+    <a class="marque" href="index.html"><i aria-hidden="true"></i>Commande FEL</a>
+    <a class="lien" href="index.html#fonctionnement">Fonctionnement</a>
+    <a class="lien" href="index.html#precision">Précision</a>
+    <a class="lien" href="index.html#securite">Sécurité</a>
+    <a class="btn" href="index.html#telecharger">Télécharger</a>
+  </div>
+</nav>
+
+<style>
+.cgu{max-width:760px;margin:0 auto;padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.cgu h1{font:400 clamp(24px,3vw,34px)/1.25 Michroma,sans-serif;color:var(--titre);margin-bottom:10px}
+.cgu .maj{color:var(--doux);font-size:14.5px;margin-bottom:36px}
+.cgu h2{font:600 19px Inter,sans-serif;max-width:none;margin:40px 0 12px;letter-spacing:-.01em}
+.cgu p{margin:0 0 14px;color:var(--ink)}
+.cgu .lead{font-size:18px;color:var(--doux)}
+.cgu ul{margin:0 0 14px;padding-left:22px}
+.cgu li{margin:6px 0}
+.cgu table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15.5px}
+.cgu th,.cgu td{text-align:left;vertical-align:top;padding:11px 12px 11px 0;border-top:1px solid var(--trait)}
+.cgu tr:last-child th,.cgu tr:last-child td{border-bottom:1px solid var(--trait)}
+.cgu th{font-weight:600;width:38%}
+@media(max-width:560px){.cgu th,.cgu td{display:block;width:auto;padding:4px 0}.cgu th{padding-top:12px}.cgu td{border-top:0}}
+</style>
+<main class="cgu">
+  <h1>Conditions d'utilisation</h1>
+  <p class="maj">Version du 16 décembre 2026</p>
+<p class="lead">Ces conditions encadrent l'utilisation de Commande FEL par les magasins clients : elles interdisent la copie et la revente du logiciel, laissent à chaque magasin la propriété de ses données et rappellent que la commande reste sous sa responsabilité.</p>
+
+<h2>1. Objet et éditeur</h2>
+<p>Commande FEL est un logiciel d'aide à la commande de fruits et légumes pour les magasins. Il comprend l'application pour ordinateur et tablette, le serveur commun qui conserve les données, et le site de téléchargement.</p>
+<p>Ces conditions s'appliquent à tout magasin (le « Client ») et à toute personne qui utilise un compte créé pour ce magasin (l'« Utilisateur »). Utiliser le logiciel vaut acceptation de ces conditions.</p>
+<table>
+<tr><th>Éditeur</th><td>À compléter</td></tr>
+<tr><th>Statut juridique</th><td>À compléter</td></tr>
+<tr><th>SIRET</th><td>À compléter</td></tr>
+<tr><th>Adresse</th><td>À compléter</td></tr>
+<tr><th>Contact</th><td>À compléter</td></tr>
+</table>
+<p>Commande FEL est un outil indépendant. Il n'est ni édité, ni approuvé par Biocoop ou par l'éditeur de B to Bio.</p>
+
+<h2>2. Accès, comptes et rôles</h2>
+<p>Le logiciel ne fonctionne qu'avec un compte. Les inscriptions libres sont fermées : l'Éditeur crée le compte du responsable de chaque magasin, et le responsable crée ceux de son équipe.</p>
+<ul>
+<li><strong>Responsable</strong> : ajoute et retire les membres de l'équipe, règle les paramètres du magasin et consulte le journal des actions.</li>
+<li><strong>Équipier</strong> : compte le stock, prépare et valide la commande. Il peut corriger une saisie mais ne supprime aucune donnée.</li>
+<li><strong>Éditeur</strong> : administre le service. Il n'accède aux données d'un magasin que pour le support, la maintenance ou la sécurité.</li>
+</ul>
+<p>Chaque compte est personnel. Son mot de passe ne se partage pas, même au sein de l'équipe. Le Client prévient l'Éditeur sans délai s'il soupçonne qu'un compte est utilisé par quelqu'un d'autre, et retire les comptes des personnes qui quittent le magasin.</p>
+
+<h2>3. Licence d'utilisation</h2>
+<p>L'Éditeur accorde au Client un droit d'utiliser le logiciel pour les besoins de son propre magasin, pendant la durée de son abonnement. Ce droit est personnel, non exclusif et ne peut être ni cédé, ni prêté, ni sous-licencié.</p>
+<p>Sont interdits, sauf accord écrit de l'Éditeur :</p>
+<ul>
+<li>copier, reproduire ou diffuser tout ou partie du logiciel, en dehors de son installation sur les appareils du magasin ;</li>
+<li>modifier, adapter, traduire le logiciel ou en créer une version dérivée ;</li>
+<li>décompiler le logiciel ou chercher à en reconstituer le code ou la méthode de calcul, sauf dans les cas que la loi autorise malgré le contrat (article L. 122-6-1 du Code de la propriété intellectuelle, notamment pour l'interopérabilité) ;</li>
+<li>revendre, louer ou mettre le logiciel à disposition d'un autre magasin ou d'un tiers ;</li>
+<li>utiliser le logiciel pour développer ou proposer un service concurrent ;</li>
+<li>contourner les protections du logiciel ou du serveur, ou tenter d'accéder aux données d'un autre magasin.</li>
+</ul>
+<p>Toute utilisation contraire permet à l'Éditeur de suspendre les comptes concernés, sans préjudice d'autres recours.</p>
+
+<h2>4. Propriété intellectuelle</h2>
+<p>Le logiciel, son code, sa méthode de calcul des suggestions, ses écrans, son nom et son site restent la propriété exclusive de l'Éditeur. La licence de l'article 3 ne transfère aucun de ces droits au Client.</p>
+<p>Les noms Biocoop, B to Bio et Magic appartiennent à leurs titulaires respectifs. Ils sont cités uniquement pour décrire les outils avec lesquels Commande FEL fonctionne.</p>
+
+<h2>5. Données</h2>
+<p>Les données de chaque magasin lui appartiennent : stocks, commandes, ventes importées et paramètres. Un magasin ne voit que ses propres données ; la base de données l'impose. L'Éditeur ne les vend pas, ne les cède pas et ne les utilise que pour faire fonctionner le service.</p>
+<table>
+<tr><th>Hébergement</th><td>Serveur commun chez Supabase, centre de données de Paris (Union européenne)</td></tr>
+<tr><th>Mots de passe B to Bio et de caisse</th><td>Jamais enregistrés par le logiciel</td></tr>
+<tr><th>Logiciel de caisse</th><td>Seulement lu, à partir des exports déposés par le magasin, jamais modifié</td></tr>
+<tr><th>Données personnelles traitées</th><td>Adresse e-mail, nom et rôle des Utilisateurs, journal de leurs actions</td></tr>
+<tr><th>Durée de conservation du journal</th><td>1 an, puis effacé</td></tr>
+<tr><th>Fin d'abonnement</th><td>Données remises au Client sur demande, puis effacées sous À compléter jours</td></tr>
+</table>
+<p><strong>Données personnelles.</strong> Pour les données de ses Utilisateurs, le Client est responsable du traitement et l'Éditeur agit comme sous-traitant, au sens de l'article 28 du RGPD. Un accord de sous-traitance, à joindre en annexe, précise les mesures de sécurité et les sous-traitants ultérieurs. Chaque Utilisateur peut demander l'accès à ses données, leur correction ou leur effacement auprès du Client ou de l'Éditeur.</p>
+<p><strong>Journal des actions.</strong> Le logiciel enregistre qui a compté le stock, validé une commande, rempli B to Bio ou importé des ventes, avec la date et l'heure. Il sert à la traçabilité des commandes, pas à mesurer le travail des salariés. Avant la mise en service, le Client informe ses salariés de ce journal et, s'il en a un, consulte son comité social et économique, comme le demandent la CNIL et le Code du travail.</p>
+
+<h2>6. Ce que fait le logiciel, et ce qu'il ne fait pas</h2>
+<p>Les quantités proposées sont des suggestions calculées à partir des ventes, du stock saisi, des commandes en route et de la météo. Elles dépendent de la justesse des données saisies par le magasin.</p>
+<p>Le logiciel remplit la mercuriale de B to Bio et la relit, mais ne clique jamais sur « Commander ». Chaque commande est vérifiée puis envoyée par une personne du magasin, qui en reste responsable : quantités, prix, dates de livraison et produits commandés.</p>
+
+<h2>7. Responsabilité, disponibilité et mises à jour</h2>
+<p>L'Éditeur fait de son mieux pour que le service fonctionne et que les calculs soient justes. Il ne garantit pas une absence totale d'erreur ni une disponibilité permanente du serveur. Sans internet, l'appli continue de fonctionner et envoie ce qui a été saisi au retour du réseau.</p>
+<p>L'Éditeur n'est pas responsable des pertes, ruptures ou surplus de marchandise liés à une commande validée par le magasin, ni des pannes de B to Bio, du logiciel de caisse ou du réseau. Sa responsabilité, si elle est engagée, est limitée au montant payé par le Client au cours des 12 derniers mois.</p>
+<p>Les mises à jour s'installent sans réinstallation. Elles sont signées par l'Éditeur : l'appli refuse toute version qui ne porte pas sa signature.</p>
+
+<h2>8. Prix, durée et fin du contrat</h2>
+<table>
+<tr><th>Prix</th><td>À compléter</td></tr>
+<tr><th>Durée</th><td>Abonnement mensuel, renouvelé tacitement chaque mois</td></tr>
+<tr><th>Résiliation par le Client</th><td>À tout moment, effet à la fin du mois en cours</td></tr>
+<tr><th>Suspension par l'Éditeur</th><td>En cas de non-paiement ou de manquement à l'article 3, après un avertissement sauf urgence</td></tr>
+<tr><th>Modification des conditions</th><td>Annoncée au Client au moins 30 jours avant ; il peut résilier s'il refuse</td></tr>
+<tr><th>Droit applicable</th><td>Droit français</td></tr>
+<tr><th>Litiges</th><td>Recherche d'un accord amiable d'abord, puis tribunaux compétents de À compléter</td></tr>
+</table>
+
+</main>
+
+<style>
+footer{padding:32px max(5vw,16px);border-top:1px solid var(--trait);font-size:14px;color:var(--doux)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer b{color:var(--titre);font:400 13px Michroma,sans-serif}
+</style>
+<footer>
+  <div class="in">
+    <b>Commande FEL</b>
+    <span>Outil indépendant, conçu dans un magasin pour les rayons fruits et légumes. Il n'est pas édité par Biocoop.</span>
+  </div>
+</footer>
+</body>
+</html>
