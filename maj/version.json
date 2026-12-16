@@ -1,5 +1,5 @@
 {
-  "version": "0.3.6",
-  "fichier": "commande-fel-0.3.6.asar",
-  "notes": "Nouveau logo. Correction : l'appli installée s'ouvre de nouveau (aucune fenêtre ne s'affichait en 0.3.5)."
+  "version": "0.3.7",
+  "fichier": "commande-fel-0.3.7.asar",
+  "notes": "Conditions d'utilisation à jour (éditeur, contact, prix, tribunal de Lyon)."
 }
