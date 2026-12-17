@@ -40,10 +40,12 @@ jobs:
           FEL_KEYSTORE_PASSWORD: ${{ secrets.FEL_KEYSTORE_PASSWORD }}
         run: |
           if [ -z "$FEL_KEYSTORE_B64" ] || [ -z "$FEL_KEYSTORE_PASSWORD" ]; then
-            echo "::error::Ajoutez les secrets FEL_KEYSTORE_B64 et FEL_KEYSTORE_PASSWORD (Settings > Secrets and variables > Actions)."
-            exit 1
+            echo "::warning::Secrets FEL_KEYSTORE_B64 et FEL_KEYSTORE_PASSWORD absents : l'APK est fabriqué pour vérification, mais pas mis en ligne."
+            echo "FEL_SIGNE=non" >> "$GITHUB_ENV"
+          else
+            echo "$FEL_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/cle-android.p12"
+            echo "FEL_SIGNE=oui" >> "$GITHUB_ENV"
           fi
-          echo "$FEL_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/cle-android.p12"
 
       - name: Version
         run: |
@@ -60,15 +62,17 @@ jobs:
       - name: Fabriquer l'APK
         working-directory: tablette/android
         env:
-          FEL_KEYSTORE: ${{ runner.temp }}/cle-android.p12
           FEL_KEYSTORE_PASSWORD: ${{ secrets.FEL_KEYSTORE_PASSWORD }}
         run: |
+          if [ "$FEL_SIGNE" = "oui" ]; then export FEL_KEYSTORE="$RUNNER_TEMP/cle-android.p12"; fi
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
-          cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/Commande-FEL-Android.apk"
+          ls app/build/outputs/apk/release/
+          cp app/build/outputs/apk/release/app-release*.apk "$RUNNER_TEMP/Commande-FEL-Android.apk"
           "$ANDROID_HOME"/build-tools/*/apksigner verify --print-certs "$RUNNER_TEMP/Commande-FEL-Android.apk" | head -3 || true
 
       - name: Mettre l'APK en ligne
+        if: env.FEL_SIGNE == 'oui'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -79,6 +83,7 @@ jobs:
             --latest=false --target "$GITHUB_SHA"
 
       - name: Annoncer la mise à jour aux tablettes
+        if: env.FEL_SIGNE == 'oui'
         run: |
           cd ..
           git pull --rebase --quiet origin main
