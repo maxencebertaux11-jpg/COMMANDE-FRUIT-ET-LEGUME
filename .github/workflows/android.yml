@@ -140,6 +140,13 @@ jobs:
             sleep 40
             mkdir -p essai
             adb exec-out screencap -p > essai/demarrage.png
+            adb forward tcp:9333 localabstract:webview_devtools_remote_$(adb shell pidof fr.commandefel.app | tr -d '\r') || true
+            node tablette/essais/cdp.cjs 9333 "window.fel.afficherBtoBio(true).then(() => 'affiché')" >> essai/cdp.txt 2>&1 || true
+            sleep 10
+            adb exec-out screencap -p > essai/btobio-affiche.png
+            node tablette/essais/cdp.cjs 9333 "window.fel.afficherBtoBio(false).then(() => 'caché')" >> essai/cdp.txt 2>&1 || true
+            sleep 3
+            adb exec-out screencap -p > essai/btobio-cache.png
             adb logcat -d | grep -iE "Capacitor|chromium|BtoBio|AndroidRuntime|fr.commandefel" | tail -300 > essai/journal.txt || true
             adb shell dumpsys activity activities | grep -i "commandefel" | head -5 >> essai/journal.txt || true
       - name: Ranger le résultat de l'essai
