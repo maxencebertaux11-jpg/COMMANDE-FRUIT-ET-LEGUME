@@ -33,6 +33,11 @@ public class BtoBioPlugin extends Plugin {
     private static final String HOTE = "btobio.biocoop.fr";
     private static final String ACCUEIL = "https://btobio.biocoop.fr/be-to-bio/home/magasin";
 
+    private static final String LARGEUR_BUREAU =
+        "(function(){var m=document.querySelector('meta[name=viewport]');"
+        + "if(!m){m=document.createElement('meta');m.name='viewport';document.head.appendChild(m);}"
+        + "m.setAttribute('content','width=1300');})()";
+
     private WebView vue;
     private FrameLayout contenu;
     private boolean visible = false;
@@ -58,6 +63,13 @@ public class BtoBioPlugin extends Plugin {
         s.setJavaScriptCanOpenWindowsAutomatically(false);
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
+        // B to Bio affiche sa version mobile (cartes) sur un écran étroit : on lui fait croire à un écran d'ordinateur
+        // (1300 px de large), dézoomé pour tenir dans la vue.
+        s.setUseWideViewPort(true);
+        s.setLoadWithOverviewMode(true);
+        s.setSupportZoom(true);
+        s.setBuiltInZoomControls(true);
+        s.setDisplayZoomControls(false);
         CookieManager.getInstance().setAcceptCookie(true);
         CookieManager.getInstance().setAcceptThirdPartyCookies(vue, true);
         vue.setWebViewClient(new WebViewClient() {
@@ -65,6 +77,11 @@ public class BtoBioPlugin extends Plugin {
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 // La vue reste sur B to Bio : tout autre site est refusé.
                 return !estBtoBio(r.getUrl());
+            }
+
+            @Override
+            public void onPageFinished(WebView v, String url) {
+                v.evaluateJavascript(LARGEUR_BUREAU, null);
             }
 
             @Override
