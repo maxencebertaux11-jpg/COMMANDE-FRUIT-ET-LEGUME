@@ -146,6 +146,7 @@ jobs:
             node tablette/essais/cdp.cjs 9333 "window.fel.afficherBtoBio(true).then(() => 'affiché')" >> essai/cdp.txt 2>&1 || true
             sleep 10
             node tablette/essais/cdp.cjs 9333 "window.Capacitor.Plugins.BtoBio.diagnostic().then((d) => JSON.stringify(d))" >> essai/cdp.txt 2>&1 || true
+            node tablette/essais/cdp.cjs 9333 "JSON.stringify({ texte: document.body ? document.body.innerText.slice(0, 300) : null, fond: document.body ? getComputedStyle(document.body).backgroundColor : null, visibilite: document.visibilityState, largeur: innerWidth, hauteur: innerHeight, enfants: document.body ? document.body.children.length : 0, ua: navigator.userAgent })" https://btobio >> essai/cdp.txt 2>&1 || true
             node tablette/essais/cdp.cjs 9333 "JSON.stringify({ largeur: innerWidth, hauteur: innerHeight, ratio: devicePixelRatio, classe: document.querySelector('.appli')?.className ?? null })" >> essai/cdp.txt 2>&1 || true
             adb exec-out screencap -p > essai/btobio-affiche.png
             adb logcat -d -b crash > essai/plantage.txt 2>&1 || true
