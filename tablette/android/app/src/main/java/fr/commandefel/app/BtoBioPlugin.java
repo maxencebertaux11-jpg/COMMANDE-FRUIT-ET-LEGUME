@@ -16,6 +16,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.getcapacitor.JSObject;
+import com.getcapacitor.Logger;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
@@ -39,6 +40,7 @@ public class BtoBioPlugin extends Plugin {
 
     @Override
     public void load() {
+        Logger.info("BtoBio", "création de la vue B to Bio");
         getActivity().runOnUiThread(this::creer);
     }
 
@@ -106,6 +108,16 @@ public class BtoBioPlugin extends Plugin {
         vue.setVisibility(visible ? View.VISIBLE : View.INVISIBLE);
     }
 
+    @Override
+    protected void handleOnDestroy() {
+        // L'activité se ferme : la vue B to Bio part avec elle (pas de page fantôme qui resterait chargée).
+        if (vue != null) {
+            if (contenu != null) contenu.removeView(vue);
+            vue.destroy();
+            vue = null;
+        }
+    }
+
     @PluginMethod
     public void afficher(PluginCall call) {
         Boolean v = call.getBoolean("visible", false);
@@ -126,6 +138,7 @@ public class BtoBioPlugin extends Plugin {
             return;
         }
         getActivity().runOnUiThread(() -> {
+            if (vue == null) { call.reject("Vue B to Bio absente."); return; }
             vue.loadUrl(url);
             call.resolve();
         });
@@ -138,18 +151,21 @@ public class BtoBioPlugin extends Plugin {
             call.reject("Aucun code à exécuter.");
             return;
         }
-        getActivity().runOnUiThread(() -> vue.evaluateJavascript(code, valeur -> {
-            JSObject r = new JSObject();
-            r.put("valeur", valeur);
-            call.resolve(r);
-        }));
+        getActivity().runOnUiThread(() -> {
+            if (vue == null) { call.reject("Vue B to Bio absente."); return; }
+            vue.evaluateJavascript(code, valeur -> {
+                JSObject r = new JSObject();
+                r.put("valeur", valeur);
+                call.resolve(r);
+            });
+        });
     }
 
     @PluginMethod
     public void adresse(PluginCall call) {
         getActivity().runOnUiThread(() -> {
             JSObject r = new JSObject();
-            r.put("url", vue.getUrl());
+            r.put("url", vue == null ? null : vue.getUrl());
             call.resolve(r);
         });
     }

@@ -133,6 +133,8 @@ jobs:
           target: google_apis
           profile: pixel_c
           disable-animations: true
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
           script: |
             adb install -r tablette/android/app/build/outputs/apk/debug/app-debug.apk
             adb logcat -c
