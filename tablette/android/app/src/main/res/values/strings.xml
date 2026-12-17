@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Commande FEL</string>
+    <string name="title_activity_main">Commande FEL</string>
+    <string name="package_name">fr.commandefel.app</string>
+    <string name="custom_url_scheme">fr.commandefel.app</string>
+</resources>

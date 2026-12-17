@@ -1,0 +1,11 @@
+{
+  "appId": "fr.commandefel.app",
+  "appName": "Commande FEL",
+  "webDir": "www",
+  "android": {
+    "path": "android"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
