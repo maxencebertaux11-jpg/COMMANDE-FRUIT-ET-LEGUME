@@ -1,5 +1,5 @@
 {
-  "version": "0.3.11",
-  "fichier": "commande-fel-0.3.11.asar",
-  "notes": "Stock et commande en plein écran, sur 3 colonnes ; B to Bio s'affiche à droite seulement à l'étape 3 ou en cliquant sur « Afficher »"
+  "version": "0.3.12",
+  "fichier": "commande-fel-0.3.12.asar",
+  "notes": "Chaque appareil retrouve les stocks, commandes et ventes Magic de l'équipe"
 }
