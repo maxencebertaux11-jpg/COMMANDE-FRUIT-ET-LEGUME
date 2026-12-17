@@ -84,22 +84,23 @@ jobs:
 
       - name: Annoncer la mise à jour aux tablettes
         if: env.FEL_SIGNE == 'oui'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          cd ..
-          git pull --rebase --quiet origin main
-          NOTES=$(node -p "require('./tablette/package.json').notes || ''")
+          D="$RUNNER_TEMP/depot-site" && rm -rf "$D"
+          git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$D"
+          cd "$D"
           node -e "
             const fs = require('fs');
             fs.writeFileSync('maj/android.json', JSON.stringify({
               version: process.env.FEL_VERSION_NAME,
-              notes: process.argv[1] || undefined,
-              apk: 'https://github.com/${{ github.repository }}/releases/download/android/Commande-FEL-Android.apk'
-            }, null, 2) + '\n');" "$NOTES"
+              apk: 'https://github.com/' + process.env.GITHUB_REPOSITORY + '/releases/download/android/Commande-FEL-Android.apk'
+            }, null, 2) + '\n');"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add maj/android.json
-          git diff --cached --quiet || git commit -m "Tablette $FEL_VERSION_NAME en ligne"
-          git push origin HEAD:main
+          git diff --cached --quiet || git commit -qm "Tablette $FEL_VERSION_NAME en ligne"
+          git push --quiet origin HEAD:main
 
   # Essai sur une tablette virtuelle : l'appli démarre, capture d'écran et journal rangés dans la branche « essais-tablette ».
   essai:
