@@ -170,6 +170,34 @@ public class BtoBioPlugin extends Plugin {
         });
     }
 
+    /** Essais : où se trouve la vue B to Bio et si elle est visible. */
+    @PluginMethod
+    public void diagnostic(PluginCall call) {
+        getActivity().runOnUiThread(() -> {
+            JSObject r = new JSObject();
+            r.put("existe", vue != null);
+            if (vue != null) {
+                int[] pos = new int[2];
+                vue.getLocationOnScreen(pos);
+                r.put("visibilite", vue.getVisibility());
+                r.put("affichee", vue.isShown());
+                r.put("x", pos[0]);
+                r.put("y", pos[1]);
+                r.put("largeur", vue.getWidth());
+                r.put("hauteur", vue.getHeight());
+                r.put("url", vue.getUrl());
+                r.put("parent", vue.getParent() == null ? null : vue.getParent().getClass().getSimpleName());
+                if (contenu != null) {
+                    r.put("rang", contenu.indexOfChild(vue));
+                    r.put("enfants", contenu.getChildCount());
+                    r.put("contenuLargeur", contenu.getWidth());
+                    r.put("contenuHauteur", contenu.getHeight());
+                }
+            }
+            call.resolve(r);
+        });
+    }
+
     static String pageInjoignable(String url) {
         String lien = estBtoBio(Uri.parse(url)) ? url : ACCUEIL;
         return "<!doctype html><html lang=\"fr\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\">"
