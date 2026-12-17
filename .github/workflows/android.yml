@@ -143,13 +143,14 @@ jobs:
             adb shell dumpsys activity activities | grep -i "commandefel" | head -5 >> essai/journal.txt || true
       - name: Ranger le résultat de l'essai
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          [ -d essai ] || exit 0
+          mkdir -p essai && ls -la essai
+          [ -n "$(ls -A essai)" ] || echo "Aucun résultat : la tablette virtuelle n'a pas démarré." > essai/journal.txt
+          D="$RUNNER_TEMP/depot-essai" && rm -rf "$D" && mkdir -p "$D" && cp -r essai "$D/" && cd "$D"
+          git init -q && git checkout -q -b essais-tablette
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch --quiet origin essais-tablette || true
-          git switch --orphan essais-tablette-tmp
-          git rm -rq --cached . || true
-          git add -f essai
-          git commit -qm "Essai tablette ${GITHUB_SHA::7}"
-          git push -f origin HEAD:essais-tablette
+          git add essai && git commit -qm "Essai tablette ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:essais-tablette
