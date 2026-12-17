@@ -75,8 +75,15 @@ public class BtoBioPlugin extends Plugin {
         vue.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
+                // B to Bio renvoie parfois vers sa page de connexion en « http » : on la recharge en « https ».
+                Uri u = r.getUrl();
+                if (u != null && "http".equals(u.getScheme()) && HOTE.equals(u.getHost())) {
+                    Logger.info("BtoBio", "passage en https " + u);
+                    v.loadUrl(u.buildUpon().scheme("https").build().toString());
+                    return true;
+                }
                 // La vue reste sur B to Bio : tout autre site est refusé.
-                boolean refuse = !estBtoBio(r.getUrl());
+                boolean refuse = !estBtoBio(u);
                 Logger.info("BtoBio", "navigation " + (refuse ? "refusée " : "acceptée ") + r.getUrl() + " redirection=" + r.isRedirect());
                 return refuse;
             }
