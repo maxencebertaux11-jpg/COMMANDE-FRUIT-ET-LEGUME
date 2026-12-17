@@ -1,5 +1,5 @@
 {
-  "version": "0.3.15",
-  "fichier": "commande-fel-0.3.15.asar",
-  "notes": "On peut remplir dès que la mercuriale est ouverte dans B to Bio"
+  "version": "0.3.16",
+  "fichier": "commande-fel-0.3.16.asar",
+  "notes": "Une commande envoyée dans B to Bio s'affiche comme validée"
 }
