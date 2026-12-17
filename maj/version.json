@@ -1,5 +1,5 @@
 {
-  "version": "0.3.12",
-  "fichier": "commande-fel-0.3.12.asar",
-  "notes": "Chaque appareil retrouve les stocks, commandes et ventes Magic de l'équipe"
+  "version": "0.3.13",
+  "fichier": "commande-fel-0.3.13.asar",
+  "notes": "La commande du jour validée sur un autre appareil est reprise ici"
 }

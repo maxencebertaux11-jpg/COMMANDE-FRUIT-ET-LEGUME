@@ -25,7 +25,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 /**
  * Vue B to Bio de la tablette : une page web à droite de l'appli, limitée au site btobio.biocoop.fr.
  * L'appli y exécute son code de remplissage (jamais de clic sur « Commander », jamais de lecture des champs de connexion).
- * Cachée, la page reste chargée (invisible) pour que l'appli connaisse l'état de la mercuriale.
+ * Cachée, la page reste chargée (hors de l'écran) pour que l'appli connaisse l'état de la mercuriale.
  */
 @CapacitorPlugin(name = "BtoBio")
 public class BtoBioPlugin extends Plugin {
@@ -81,7 +81,7 @@ public class BtoBioPlugin extends Plugin {
                 v.loadDataWithBaseURL(null, pageInjoignable(r.getUrl().toString()), "text/html", "utf-8", null);
             }
         });
-        vue.setVisibility(View.INVISIBLE);
+        vue.setTranslationX(100000);
         contenu = getActivity().findViewById(android.R.id.content);
         contenu.addView(vue, new FrameLayout.LayoutParams(1, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.END));
         contenu.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> placer());
@@ -105,7 +105,9 @@ public class BtoBioPlugin extends Plugin {
             lp.rightMargin = barres.right;
             vue.setLayoutParams(lp);
         }
-        vue.setVisibility(visible ? View.VISIBLE : View.INVISIBLE);
+        // Toujours « visible » pour Android (sinon la page ne se dessine plus) : cachée, elle est simplement poussée hors de l'écran.
+        vue.setVisibility(View.VISIBLE);
+        vue.setTranslationX(visible ? 0 : largeur + barres.right + 1);
     }
 
     @Override
@@ -180,6 +182,7 @@ public class BtoBioPlugin extends Plugin {
                 int[] pos = new int[2];
                 vue.getLocationOnScreen(pos);
                 r.put("visibilite", vue.getVisibility());
+                r.put("decalage", vue.getTranslationX());
                 r.put("affichee", vue.isShown());
                 r.put("x", pos[0]);
                 r.put("y", pos[1]);
