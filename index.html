@@ -6,8 +6,8 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Commande FEL</title>
-<meta name="claude:search" content="Site de présentation et de téléchargement de Commande FEL, une application de bureau qui calcule la commande de fruits et légumes d'un magasin bio et remplit le bon de commande en ligne. Mise en page épurée, blanche et bleu nuit, avec de vraies captures de l'application, la précision mesurée de la prévision et les boutons de téléchargement Mac et Windows. Landing page, site produit.">
-<meta name="description" content="Commande FEL calcule la commande de fruits et légumes à partir du stock et des ventes, puis remplit B to Bio. Pour Mac et Windows.">
+<meta name="claude:search" content="Site de présentation et de téléchargement de Commande FEL, une application de bureau qui calcule la commande de fruits et légumes d'un magasin bio et remplit le bon de commande en ligne. Mise en page épurée, blanche et bleu nuit, avec de vraies captures de l'application, la précision mesurée de la prévision et les boutons de téléchargement Mac, Windows et tablette Android. Landing page, site produit.">
+<meta name="description" content="Commande FEL calcule la commande de fruits et légumes à partir du stock et des ventes, puis remplit B to Bio. Pour Mac, Windows et tablette Android.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -202,7 +202,7 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px;background:var(--nuit);co
 .accord{font-size:14px;color:var(--doux);margin-top:6px}
 .accord a,footer a{color:inherit;text-underline-offset:3px}
 .plateforme.bientot .btn{background:transparent;border-color:var(--trait);color:var(--doux);pointer-events:none}
-.install{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding-top:40px;border-top:1px solid var(--trait)}
+.install{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-top:40px;border-top:1px solid var(--trait)}
 .install h3{font-size:16px;margin-bottom:10px}
 .install ol{margin:0;padding-left:20px;color:var(--doux);font-size:15px}
 .install li{margin:5px 0}
@@ -218,7 +218,7 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px;background:var(--nuit);co
     <div class="plateformes">
       <div class="plateforme"><h3>Mac</h3><p>Puce Apple, M1 et suivantes · <span data-v="mac"></span></p><a class="btn plein" id="dl-mac" href="#telecharger">Télécharger</a></div>
       <div class="plateforme"><h3>Windows</h3><p>Windows 10 ou 11, 64 bits · <span data-v="windows"></span></p><a class="btn plein" id="dl-windows" href="#telecharger">Télécharger</a></div>
-      <div class="plateforme bientot"><h3>Tablette Android</h3><p>Compter en rayon et commander depuis la réserve.</p><span class="btn">Bientôt</span></div>
+      <div class="plateforme bientot" id="pf-android"><h3>Tablette Android</h3><p>Compter en rayon et commander, tout sur la tablette · <span data-v="android">bientôt</span></p><a class="btn" id="dl-android" aria-disabled="true">Bientôt</a></div>
       <p class="accord">En téléchargeant Commande FEL, vous acceptez ses <a href="conditions.html">conditions d'utilisation</a>. Le logiciel est protégé : sa copie, sa revente et sa décompilation sont interdites.</p>
     </div>
     <div class="install">
@@ -229,6 +229,10 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px;background:var(--nuit);co
       <div>
         <h3>Première ouverture sur Windows</h3>
         <ol><li>Clic droit sur le fichier téléchargé, « Extraire tout », puis ouvrez Commande FEL.exe.</li><li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires ».</li><li>Puis sur « Exécuter quand même ». Cela ne se fait qu'une fois.</li></ol>
+      </div>
+      <div>
+        <h3>Installation sur tablette Android</h3>
+        <ol><li>Sur la tablette, ouvrez ce site dans Chrome et touchez « Télécharger ».</li><li>Ouvrez le fichier téléchargé. Android demande d'autoriser Chrome à installer des applis : touchez « Paramètres », activez « Autoriser cette source », puis revenez.</li><li>Touchez « Installer ». Si Play Protect prévient que l'appli est inconnue, touchez « Installer quand même ». Les mises à jour se proposent ensuite dans l'appli.</li></ol>
       </div>
     </div>
   </div>
@@ -256,6 +260,14 @@ footer b{color:var(--titre);font:400 13px Michroma,sans-serif}
     document.getElementById('dl-' + nom).href = base + f;
     document.querySelector(`[data-v="${nom}"]`).textContent = 'version ' + version;
   }
+  // Tablette : le bouton s'active dès que GitHub a mis l'appli en ligne (maj/android.json).
+  fetch('maj/android.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((m) => {
+    if (!m || !m.apk) return;
+    const a = document.getElementById('dl-android');
+    a.href = m.apk; a.textContent = 'Télécharger'; a.classList.add('plein'); a.removeAttribute('aria-disabled');
+    document.getElementById('pf-android').classList.remove('bientot');
+    document.querySelector('[data-v="android"]').textContent = 'version ' + m.version;
+  }).catch(() => {});
 }
 </script>
 </body>
