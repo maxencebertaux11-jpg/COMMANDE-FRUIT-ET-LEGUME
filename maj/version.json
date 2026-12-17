@@ -1,5 +1,5 @@
 {
-  "version": "0.3.16",
-  "fichier": "commande-fel-0.3.16.asar",
-  "notes": "Une commande envoyée dans B to Bio s'affiche comme validée"
+  "version": "0.3.17",
+  "fichier": "commande-fel-0.3.17.asar",
+  "notes": "Après l'envoi dans B to Bio, stock et commande repartent de zéro"
 }
