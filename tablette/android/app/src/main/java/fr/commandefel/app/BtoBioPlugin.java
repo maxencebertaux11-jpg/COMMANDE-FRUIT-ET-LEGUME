@@ -86,6 +86,14 @@ public class BtoBioPlugin extends Plugin {
         contenu.addView(vue, new FrameLayout.LayoutParams(1, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.END));
         contenu.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, ob) -> placer());
         placer();
+    }
+
+    private boolean chargee = false;
+
+    /** B to Bio ne se charge qu'une fois la vue à sa vraie taille : le site dessine sa page d'après la taille de l'écran au démarrage. */
+    private void chargerSiPrete() {
+        if (chargee || vue == null || vue.getLayoutParams().width <= 1) return;
+        chargee = true;
         vue.loadUrl(ACCUEIL);
     }
 
@@ -108,6 +116,7 @@ public class BtoBioPlugin extends Plugin {
         // Toujours « visible » pour Android (sinon la page ne se dessine plus) : cachée, elle est simplement poussée hors de l'écran.
         vue.setVisibility(View.VISIBLE);
         vue.setTranslationX(visible ? 0 : largeur + barres.right + 1);
+        chargerSiPrete();
     }
 
     @Override
@@ -141,6 +150,7 @@ public class BtoBioPlugin extends Plugin {
         }
         getActivity().runOnUiThread(() -> {
             if (vue == null) { call.reject("Vue B to Bio absente."); return; }
+            chargee = true;
             vue.loadUrl(url);
             call.resolve();
         });
