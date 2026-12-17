@@ -76,11 +76,19 @@ public class BtoBioPlugin extends Plugin {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 // La vue reste sur B to Bio : tout autre site est refusé.
-                return !estBtoBio(r.getUrl());
+                boolean refuse = !estBtoBio(r.getUrl());
+                Logger.info("BtoBio", "navigation " + (refuse ? "refusée " : "acceptée ") + r.getUrl() + " redirection=" + r.isRedirect());
+                return refuse;
+            }
+
+            @Override
+            public void onPageStarted(WebView v, String url, android.graphics.Bitmap icone) {
+                Logger.info("BtoBio", "début " + url);
             }
 
             @Override
             public void onPageFinished(WebView v, String url) {
+                Logger.info("BtoBio", "fin " + url);
                 v.evaluateJavascript(LARGEUR_BUREAU, null);
             }
 
@@ -93,6 +101,7 @@ public class BtoBioPlugin extends Plugin {
 
             @Override
             public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
+                Logger.info("BtoBio", "erreur " + e.getErrorCode() + " " + e.getDescription() + " " + r.getUrl() + " principal=" + r.isForMainFrame());
                 if (!r.isForMainFrame() || !estBtoBio(r.getUrl())) return;
                 // B to Bio injoignable : un message clair et un bouton « Réessayer » plutôt qu'une page blanche.
                 v.loadDataWithBaseURL(null, pageInjoignable(r.getUrl().toString()), "text/html", "utf-8", null);
