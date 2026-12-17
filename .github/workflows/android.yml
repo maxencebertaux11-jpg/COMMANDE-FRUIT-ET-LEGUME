@@ -144,6 +144,8 @@ jobs:
             node tablette/essais/cdp.cjs 9333 "window.fel.afficherBtoBio(true).then(() => 'affiché')" >> essai/cdp.txt 2>&1 || true
             sleep 10
             adb exec-out screencap -p > essai/btobio-affiche.png
+            adb logcat -d -b crash > essai/plantage.txt 2>&1 || true
+            adb logcat -d | grep -iE "AndroidRuntime|ANR|BtoBio|fr.commandefel|WindowManager.*commandefel|ActivityManager.*commandefel" | tail -200 > essai/apres-affichage.txt || true
             node tablette/essais/cdp.cjs 9333 "window.fel.afficherBtoBio(false).then(() => 'caché')" >> essai/cdp.txt 2>&1 || true
             sleep 3
             adb exec-out screencap -p > essai/btobio-cache.png
