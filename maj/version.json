@@ -1,5 +1,5 @@
 {
-  "version": "0.3.20",
-  "fichier": "commande-fel-0.3.20.asar",
-  "notes": "Commande « Prise en compte » dans B to Bio reconnue comme validée"
+  "version": "0.3.21",
+  "fichier": "commande-fel-0.3.21.asar",
+  "notes": "Écran Stock : bouton « Nouveau » pour créer un fruit ou légume absent du cadencier. Il est rangé à sa place alphabétique, avec la pastille « Nouveau » pendant 2 semaines, et apparaît sur tous les appareils du magasin."
 }
