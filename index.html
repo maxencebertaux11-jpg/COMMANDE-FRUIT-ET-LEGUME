@@ -54,7 +54,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:30;padding:0 max(5vw,18px);trans
 nav.colle{background:rgba(16,24,32,.82);backdrop-filter:blur(14px);border-color:rgba(184,208,222,.12)}
 nav .in{display:flex;align-items:center;gap:30px;height:74px}
 .marque{display:flex;align-items:center;gap:12px;font:700 22px Sora,sans-serif;letter-spacing:-.02em;color:var(--platine);text-decoration:none;margin-right:auto}
-.marque svg{width:40px;height:auto}
+.marque img{display:block;height:34px;width:auto}
 nav .l{font-size:15px;color:var(--ciel);text-decoration:none;opacity:.85}
 nav .l:hover{opacity:1}
 nav .dl-btn{min-height:44px;padding:0 20px;font-size:15px}
@@ -194,7 +194,8 @@ body.sans-gl #ciel{display:block}
 
 footer{padding:32px max(5vw,18px);border-top:1px solid rgba(184,208,222,.12);font-size:14px;color:var(--acier)}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center}
-footer b{color:var(--platine);font:700 18px Sora}
+footer .logo-pied{display:inline-block}
+footer .logo-pied img{display:block;height:26px;width:auto}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.lecteur .cadre{transform:none}}
 </style>
@@ -206,7 +207,7 @@ footer b{color:var(--platine);font:700 18px Sora}
 
 <nav id="nav">
   <div class="in">
-    <a class="marque" href="#haut"><svg viewBox="20 20 206 160" aria-hidden="true"><path d="M148.86 138.17 A62 62 0 1 1 148.86 61.83" fill="none" stroke="#F0F5F7" stroke-width="16"/><path d="M122 78 L144 100 L122 122" fill="none" stroke="#7394AC" stroke-width="12.8" stroke-linecap="square"/><path d="M148 78 L170 100 L148 122" fill="none" stroke="#B8D0DE" stroke-width="12.8" stroke-linecap="square"/><circle cx="203" cy="100" r="8" fill="#B8D0DE"/></svg>Picom</a>
+    <a class="marque" href="#haut" aria-label="Picom, retour en haut"><img src="picom-logo-clair.svg" alt="Picom" width="112" height="50"></a>
     <a class="l" href="#video">Vidéo</a>
     <a class="l" href="#fonctionnement">Fonctionnement</a>
     <a class="l" href="#securite">Sécurité</a>
@@ -346,7 +347,7 @@ footer b{color:var(--platine);font:700 18px Sora}
 
 <footer>
   <div class="in">
-    <b>Picom</b>
+    <span class="logo-pied"><img src="picom-logo-clair.svg" alt="Picom" width="90" height="40"></span>
     <span>Un outil indépendant, imaginé dans un magasin pour les équipes fruits et légumes. Il n'est pas édité par Biocoop. · <a href="conditions.html">Conditions d'utilisation</a></span>
   </div>
 </footer>

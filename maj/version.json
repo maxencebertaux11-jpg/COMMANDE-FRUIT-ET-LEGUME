@@ -1,5 +1,5 @@
 {
-  "version": "0.3.27",
-  "fichier": "commande-fel-0.3.27.asar",
-  "notes": "Mises à jour : l'appli les cherche maintenant sur le site Picom hébergé chez Cloudflare (plus rapide), avec l'ancien site GitHub en secours."
+  "version": "0.3.28",
+  "fichier": "commande-fel-0.3.28.asar",
+  "notes": "Nouveau logo Picom dans l'appli. Et une mise à jour annoncée depuis longtemps se télécharge toujours : l'appli relit le site juste avant d'installer."
 }
