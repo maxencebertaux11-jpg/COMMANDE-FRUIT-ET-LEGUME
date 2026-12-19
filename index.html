@@ -100,8 +100,8 @@ body.sans-gl #ciel{display:block}
 .hero .note{margin-top:22px;font-size:14px;color:var(--acier)}
 
 /* Vidéo */
-.video{padding-top:0}
-.lecteur{perspective:1800px;margin-top:-80px}
+.video{padding-top:clamp(48px,6vw,80px)}
+.lecteur{perspective:1800px;max-width:880px;margin:0 auto}
 .lecteur .cadre{border-radius:22px;overflow:hidden;border:1px solid rgba(184,208,222,.25);background:var(--charbon);transform-origin:50% 0;transform:rotateX(var(--incl,22deg)) scale(var(--ech,.92));box-shadow:0 40px 120px -30px rgba(115,148,172,.45)}
 .lecteur video{width:100%;aspect-ratio:16/9;object-fit:cover}
 
