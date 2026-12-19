@@ -1,5 +1,5 @@
 {
-  "version": "0.3.24",
-  "fichier": "commande-fel-0.3.24.asar",
-  "notes": "Récapitulatif B to Bio : le prix du colis HT s'affiche à côté de chaque produit rempli et vérifié (prix net HT de la mercuriale × contenu du colis). L'appli relit aussi le colisage au nouveau format de B to Bio (« 5 KG », « 12 unités »)."
+  "version": "0.3.25",
+  "fichier": "commande-fel-0.3.25.asar",
+  "notes": "Récapitulatif B to Bio : le prix au kilo (prix net HT de la mercuriale) s'affiche à côté de chaque produit rempli : rouge s'il est cher par rapport à son prix habituel, orange dans la moyenne, vert s'il est bas. Les couleurs arrivent au fil des commandes (l'appli garde les prix de chaque mercuriale)."
 }
