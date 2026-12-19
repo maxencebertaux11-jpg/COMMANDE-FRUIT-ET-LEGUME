@@ -1,5 +1,5 @@
 {
-  "version": "0.3.26",
-  "fichier": "commande-fel-0.3.26.asar",
-  "notes": "Suggestions plus justes : la semaine la plus récente compte davantage (erreur de prévision 45,7 % → 43,2 % sur l'historique du magasin), et un produit toujours prévu trop haut ou trop bas est corrigé tout seul, avec l'explication dans « suggéré »."
+  "version": "0.3.27",
+  "fichier": "commande-fel-0.3.27.asar",
+  "notes": "Mises à jour : l'appli les cherche maintenant sur le site Picom hébergé chez Cloudflare (plus rapide), avec l'ancien site GitHub en secours."
 }
