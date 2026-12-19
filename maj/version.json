@@ -1,5 +1,5 @@
 {
-  "version": "0.3.23",
-  "fichier": "commande-fel-0.3.23.asar",
-  "notes": "Nouvel article « Pommes locales » (autre fournisseur que Biocoop) : les pommes locales en stock sont retirées des pommes Biocoop suggérées (1 colis local = 1 colis Biocoop en moins) ; pareil pour les « Poire locales ». Étiquette « Local », pas de quantité proposée pour eux (commande chez le producteur à part). Pomme FUJI et Pomme Mandy regroupées dans « Pommes locales ». Codes citrons : CIJAI2 = Citron Jaune, CIGCC1 = Citron corse gros."
+  "version": "0.3.24",
+  "fichier": "commande-fel-0.3.24.asar",
+  "notes": "Récapitulatif B to Bio : le prix du colis HT s'affiche à côté de chaque produit rempli et vérifié (prix net HT de la mercuriale × contenu du colis). L'appli relit aussi le colisage au nouveau format de B to Bio (« 5 KG », « 12 unités »)."
 }
