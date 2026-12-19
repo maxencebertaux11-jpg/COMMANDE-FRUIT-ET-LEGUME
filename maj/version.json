@@ -1,5 +1,5 @@
 {
-  "version": "0.3.21",
-  "fichier": "commande-fel-0.3.21.asar",
-  "notes": "Écran Stock : bouton « Nouveau » pour créer un fruit ou légume absent du cadencier. Il est rangé à sa place alphabétique, avec la pastille « Nouveau » pendant 2 semaines, et apparaît sur tous les appareils du magasin."
+  "version": "0.3.22",
+  "fichier": "commande-fel-0.3.22.asar",
+  "notes": "Écran Stock : micro vert pour dicter le stock dans le désordre (« poireaux 3, pas de fenouil, 2 et demi de brocoli »). L'appli montre ce qu'elle a compris, les doutes en orange, et n'enregistre qu'après « Valider ». Sur la tablette, la reconnaissance vocale d'Android ; sur l'ordinateur, la dictée du système (Windows + H, ou Fn deux fois sur Mac)."
 }
