@@ -1,0 +1,10 @@
+pages : https://btobio.biocoop.fr/auth/login | https://localhost/
+résultat : {"result":{"type":"string","value":"affiché"}}
+pages : https://btobio.biocoop.fr/auth/login | https://localhost/
+résultat : {"result":{"type":"string","value":"{\"existe\":true,\"visibilite\":0,\"decalage\":0,\"affichee\":true,\"x\":1120,\"y\":96,\"largeur\":1440,\"hauteur\":1464,\"url\":\"https://btobio.biocoop.fr/auth/login\",\"parent\":\"ContentFrameLayout\",\"rang\":1,\"enfants\":2,\"contenuLargeur\":2560,\"contenuHauteur\":1632}"}}
+pages : https://btobio.biocoop.fr/auth/login | https://localhost/
+résultat : {"result":{"type":"string","value":"{\"texte\":\"B to Bio\\nConnexion\\nToute l'offre produits Biocoop SA Coop\\n\\nVersion: 4.16.0\\n\\nNavigateurs compatibles : Firefox, Chrome\",\"fond\":\"rgb(0, 50, 160)\",\"visibilite\":\"visible\",\"largeur\":1300,\"hauteur\":1322,\"enfants\":1,\"ua\":\"Mozilla/5.0 (Linux; Android 14; Android SDK built for x86_64 Build/UE1A.230829.036.A1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Safari/537.36\",\"flutter\":false,\"toiles\":[],\"webgl\":true,\"balises\":\"DIV\"}"}}
+pages : https://btobio.biocoop.fr/auth/login | https://localhost/
+résultat : {"result":{"type":"string","value":"{\"largeur\":1280,\"hauteur\":816,\"ratio\":2,\"classe\":null}"}}
+pages : https://btobio.biocoop.fr/auth/login | https://localhost/
+résultat : {"result":{"type":"string","value":"caché"}}
