@@ -1,5 +1,5 @@
 {
-  "version": "0.3.25",
-  "fichier": "commande-fel-0.3.25.asar",
-  "notes": "Récapitulatif B to Bio : le prix au kilo (prix net HT de la mercuriale) s'affiche à côté de chaque produit rempli : rouge s'il est cher par rapport à son prix habituel, orange dans la moyenne, vert s'il est bas. Les couleurs arrivent au fil des commandes (l'appli garde les prix de chaque mercuriale)."
+  "version": "0.3.26",
+  "fichier": "commande-fel-0.3.26.asar",
+  "notes": "Suggestions plus justes : la semaine la plus récente compte davantage (erreur de prévision 45,7 % → 43,2 % sur l'historique du magasin), et un produit toujours prévu trop haut ou trop bas est corrigé tout seul, avec l'explication dans « suggéré »."
 }
