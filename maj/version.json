@@ -1,5 +1,5 @@
 {
-  "version": "0.3.29",
-  "fichier": "commande-fel-0.3.29.asar",
-  "notes": "Plusieurs magasins : chaque magasin n'a que ses propres données (un nouveau magasin démarre vierge) et chaque appareil reste attaché à son magasin."
+  "version": "0.3.30",
+  "fichier": "commande-fel-0.3.30.asar",
+  "notes": "Le logiciel s'appelle maintenant Picom (nom, logo et icônes). La dictée partage ce qu'elle apprend entre la tablette et les ordinateurs du magasin."
 }

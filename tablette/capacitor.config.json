@@ -1,6 +1,6 @@
 {
   "appId": "fr.commandefel.app",
-  "appName": "Commande FEL",
+  "appName": "Picom",
   "webDir": "www",
   "android": {
     "path": "android"

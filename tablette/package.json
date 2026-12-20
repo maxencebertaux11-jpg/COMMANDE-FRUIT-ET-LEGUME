@@ -1,8 +1,8 @@
 {
   "name": "commande-fel-tablette",
   "private": true,
-  "version": "0.3.29",
-  "description": "Commande FEL pour tablette Android (fabriquée par GitHub). Tous droits réservés.",
+  "version": "0.3.30",
+  "description": "Picom pour tablette Android (fabriquée par GitHub). Tous droits réservés.",
   "dependencies": {
     "@capacitor/core": "^9.2.0",
     "@capacitor/android": "^9.2.0",
