@@ -1,5 +1,5 @@
 {
-  "version": "0.3.28",
-  "fichier": "commande-fel-0.3.28.asar",
-  "notes": "Nouveau logo Picom dans l'appli. Et une mise à jour annoncée depuis longtemps se télécharge toujours : l'appli relit le site juste avant d'installer."
+  "version": "0.3.29",
+  "fichier": "commande-fel-0.3.29.asar",
+  "notes": "Plusieurs magasins : chaque magasin n'a que ses propres données (un nouveau magasin démarre vierge) et chaque appareil reste attaché à son magasin."
 }
