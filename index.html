@@ -9,7 +9,7 @@
 <meta name="description" content="Picom prépare la commande fruits et légumes d'après le stock et les ventes, puis remplit B to Bio. Pour Mac, Windows et tablette Android.">
 <meta property="og:title" content="Picom">
 <meta property="og:description" content="Moins de temps sur la commande, plus de temps en rayon.">
-<meta property="og:image" content="https://maxencebertaux11-jpg.github.io/COMMANDE-FRUIT-ET-LEGUME/video/picom.jpg">
+<meta property="og:image" content="https://picom-app.com/video/picom.jpg">
 <link rel="preload" href="polices/sora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Sora;font-weight:400;font-display:swap;src:url(polices/sora-latin-400-normal.woff2) format("woff2")}
@@ -395,8 +395,8 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 </script>
 <script>
 {
-  // Installateurs hébergés dans Cloudflare R2 (bucket picom-telechargements).
-  const base = 'https://pub-14a82547d3a14ae7a852a45087ed2b83.r2.dev/';
+  // Installateurs hébergés dans Cloudflare R2 (bucket picom-telechargements), à l'adresse telecharger.picom-app.com.
+  const base = 'https://telecharger.picom-app.com/';
   const fichiers = { mac: 'Picom-Mac.zip', windows: 'Picom-Windows.zip' };
   const version = '0.3.6';
   for (const [nom, f] of Object.entries(fichiers)) {
