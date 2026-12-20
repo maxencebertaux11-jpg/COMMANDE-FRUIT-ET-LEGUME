@@ -395,9 +395,9 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 </script>
 <script>
 {
-  // Lien vers la version exacte : ne dépend pas de la case « latest » de GitHub.
-  const base = 'https://github.com/maxencebertaux11-jpg/COMMANDE-FRUIT-ET-LEGUME/releases/download/v0.3.6/';
-  const fichiers = { mac: 'Commande-FEL-Mac.zip', windows: 'Commande-FEL-Windows.zip' };
+  // Installateurs hébergés dans Cloudflare R2 (bucket picom-telechargements).
+  const base = 'https://pub-14a82547d3a14ae7a852a45087ed2b83.r2.dev/';
+  const fichiers = { mac: 'Picom-Mac.zip', windows: 'Picom-Windows.zip' };
   const version = '0.3.6';
   for (const [nom, f] of Object.entries(fichiers)) {
     document.getElementById('dl-' + nom).href = base + f;
