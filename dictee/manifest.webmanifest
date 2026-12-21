@@ -1,0 +1,11 @@
+{
+  "name": "Picom · dictée du stock",
+  "short_name": "Picom dictée",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "lang": "fr",
+  "icons": [{ "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}

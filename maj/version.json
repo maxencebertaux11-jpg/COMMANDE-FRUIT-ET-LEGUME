@@ -1,5 +1,5 @@
 {
-  "version": "0.3.34",
-  "fichier": "commande-fel-0.3.34.asar",
-  "notes": "Tablette : plein écran (les boutons d'Android sont cachés, un glissement depuis le bord les fait revenir) et la dictée garde ce qui a été dit même quand la tablette coupe la phrase."
+  "version": "0.3.35",
+  "fichier": "commande-fel-0.3.35.asar",
+  "notes": "Le stock dicté au téléphone s'ajoute au comptage du jour déjà commencé sur l'ordinateur ou la tablette."
 }

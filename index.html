@@ -20,7 +20,9 @@
 @font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(polices/manrope-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(polices/manrope-latin-700-normal.woff2) format("woff2")}
 /* Palette : uniquement ces cinq couleurs (avec parfois de la transparence). */
-:root{--encre:#101820;--charbon:#354B60;--acier:#7394AC;--ciel:#B8D0DE;--platine:#F0F5F7}
+:root{--encre:#101820;--charbon:#354B60;--acier:#7394AC;--ciel:#B8D0DE;--platine:#F0F5F7;--sang:#FF9F1C}
+/* Couleur d'accent : uniquement pour l'information la plus importante (15 à 20 minutes). */
+.r{color:var(--sang);font-weight:700}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth;background:var(--encre)}
 body{background:transparent!important}
@@ -34,7 +36,7 @@ a{color:inherit}
 img,video{max-width:100%;display:block}
 .band{padding:clamp(72px,10vw,136px) max(5vw,18px);position:relative}
 .in{max-width:1140px;margin:0 auto;position:relative}
-.sur{display:inline-block;font:600 13px Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--acier);margin-bottom:16px}
+.sur{display:inline-block;font:600 15px Manrope;color:var(--acier);margin-bottom:14px}
 
 /* Le gros bouton Télécharger : clair sur fond sombre, avec une onde qui pulse. */
 .dl-btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 30px;border-radius:999px;background:var(--platine);color:var(--encre);font:700 17px Sora,sans-serif;text-decoration:none;transition:transform .25s,background .25s;isolation:isolate}
@@ -110,7 +112,7 @@ body.sans-gl #ciel{display:block}
 .temps .chiffres div{padding:30px 28px;border-radius:20px;background:rgba(16,24,32,.55);backdrop-filter:blur(8px);border:1px solid rgba(184,208,222,.12);transition:transform .35s,background .35s}
 .temps .chiffres div:hover{transform:translateY(-6px);background:rgba(53,75,96,.7)}
 .temps strong{display:block;font:700 clamp(34px,4vw,54px)/1 Sora,sans-serif;letter-spacing:-.03em;color:var(--platine)}
-.temps .avec strong{color:var(--ciel)}
+.temps .avec strong{color:var(--sang)}
 .temps .chiffres span{display:block;margin-top:14px;font-size:15.5px;color:var(--acier)}
 .barres{margin-top:44px;display:grid;gap:14px;max-width:900px}
 .barres p{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
@@ -118,7 +120,7 @@ body.sans-gl #ciel{display:block}
 .piste i{display:block;height:100%;width:0;border-radius:6px;transition:width 1.8s cubic-bezier(.2,.7,.2,1)}
 .piste .avant{background:var(--charbon);box-shadow:inset 0 0 0 1px var(--acier)}
 .piste .apres{background:linear-gradient(90deg,var(--acier),var(--ciel),var(--platine))}
-.vu .piste .avant{width:100%}.vu .piste .apres{width:44%;transition-delay:.5s}
+.vu .piste .avant{width:100%}.vu .piste .apres{width:39%;transition-delay:.5s}
 .temps small{display:block;margin-top:26px;font-size:14px;color:var(--acier);max-width:70ch}
 @media(max-width:760px){.temps .chiffres{grid-template-columns:minmax(0,1fr)}}
 
@@ -138,18 +140,15 @@ body.sans-gl #ciel{display:block}
 .capture img{width:100%;height:auto;aspect-ratio:1120/1000;object-fit:cover;object-position:top}
 @media(max-width:900px){.etapes,.captures{grid-template-columns:minmax(0,1fr)}}
 
-/* Plus */
-.plus .grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:48px}
-.plus article{padding:28px 24px;border-radius:20px;background:rgba(16,24,32,.55);backdrop-filter:blur(8px);border:1px solid rgba(184,208,222,.12);transition:transform .35s,border-color .35s}
-.plus article:hover{transform:translateY(-6px);border-color:rgba(184,208,222,.4)}
-.plus .trait{width:36px;height:4px;border-radius:2px;background:var(--ciel);margin-bottom:22px}
-.plus article:nth-child(2) .trait{background:var(--acier)}
-.plus article:nth-child(3) .trait{background:var(--platine)}
-.plus article:nth-child(4) .trait{background:var(--charbon);box-shadow:inset 0 0 0 1px var(--acier)}
-.plus h3{margin-bottom:8px}
-.plus p{font-size:15.5px;color:var(--acier)}
-@media(max-width:1000px){.plus .grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.plus .grille{grid-template-columns:minmax(0,1fr)}}
+/* Plus : une liste simple, comme dans un journal */
+.plus .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.plus h2{position:sticky;top:110px}
+.plus ul{list-style:none;margin:0;padding:0}
+.plus li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid rgba(184,208,222,.18)}
+.plus li:last-child{border-bottom:1px solid rgba(184,208,222,.18)}
+.plus h3{font-size:19px;margin:0}
+.plus li p{color:var(--ciel);font-size:16.5px}
+@media(max-width:900px){.plus .in{grid-template-columns:minmax(0,1fr)}.plus h2{position:static}.plus li{grid-template-columns:minmax(0,1fr);gap:6px}}
 
 /* Précision */
 .precision{background:rgba(53,75,96,.55);backdrop-filter:blur(6px)}
@@ -219,7 +218,7 @@ footer .logo-pied img{display:block;height:26px;width:auto}
   <div class="in">
     <p class="sur">Pour les rayons fruits et légumes</p>
     <h1>Moins de temps sur la commande. <em>Plus de temps en rayon.</em></h1>
-    <p class="chapo">Vous dites ce qui reste en rayon, Picom prépare la commande et remplit B to Bio sans qu'on recopie une ligne. Chez nous, elle est passée de 45 minutes à 15 ou 25.</p>
+    <p class="chapo">Vous dites ce qui reste en rayon, Picom prépare la commande et remplit B to Bio sans qu'on recopie une ligne. Chez nous, elle est passée de 45 minutes à <b class="r">15 ou 20</b>.</p>
     <div class="actions">
       <a class="dl-btn" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Télécharger gratuitement</a>
       <a class="btn2" href="#video">Voir la vidéo</a>
@@ -237,15 +236,15 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 <section class="band temps" style="padding-top:clamp(40px,6vw,72px)">
   <div class="in rv">
     <p class="sur">Le temps gagné</p>
-    <h2>Vingt à trente minutes de gagnées, à chaque commande</h2>
+    <h2>Vingt-cinq à trente minutes de gagnées, à chaque commande</h2>
     <div class="chiffres">
       <div><strong>45 min</strong><span>avant, entre le cadencier, la calculette et B to Bio</span></div>
-      <div class="avec"><strong>15–25 min</strong><span>avec Picom, du tour du rayon à l'envoi</span></div>
+      <div class="avec"><strong>15–20 min</strong><span>avec Picom, du tour du rayon à l'envoi</span></div>
       <div><strong>2 h</strong><span>rendues à l'équipe chaque semaine, au mieux</span></div>
     </div>
     <div class="barres">
       <div><p><span>Avant</span><span>45 min</span></p><div class="piste"><i class="avant"></i></div></div>
-      <div><p><span>Avec Picom</span><span>15 à 25 min</span></p><div class="piste"><i class="apres"></i></div></div>
+      <div><p><span>Avec Picom</span><span>15 à 20 min</span></p><div class="piste"><i class="apres"></i></div></div>
     </div>
     <small>Nos temps au magasin pilote, avec 4 commandes par semaine. La dictée du stock vient d'arriver : on compte gagner encore quelques minutes au comptage.</small>
   </div>
@@ -269,14 +268,13 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 
 <section class="band plus">
   <div class="in">
-    <p class="sur">Aussi</p>
     <h2 class="rv">Pensé dans le rayon, avec l'équipe</h2>
-    <div class="grille">
-      <article class="rv"><div class="trait"></div><h3>Dictée du stock</h3><p>Picom ne connaît que vos produits, et il apprend votre façon de les appeler.</p></article>
-      <article class="rv"><div class="trait"></div><h3>Produits locaux</h3><p>Les pommes et les poires du producteur comptent dans le stock : on en commande d'autant moins ailleurs.</p></article>
-      <article class="rv"><div class="trait"></div><h3>Ordinateur et tablette</h3><p>On compte en rayon sur la tablette, on retrouve tout sur l'ordinateur, même quand le réseau lâche.</p></article>
-      <article class="rv"><div class="trait"></div><h3>Ventes de caisse</h3><p>L'export de la semaine est repris tout seul. Personne n'a rien à recopier.</p></article>
-    </div>
+    <ul>
+      <li class="rv"><h3>Dictée du stock</h3><p>Picom ne connaît que vos produits, et il apprend votre façon de les appeler.</p></li>
+      <li class="rv"><h3>Produits locaux</h3><p>Les pommes et les poires du producteur comptent dans le stock : on en commande d'autant moins ailleurs.</p></li>
+      <li class="rv"><h3>Ordinateur et tablette</h3><p>On compte en rayon sur la tablette, on retrouve tout sur l'ordinateur, même quand le réseau lâche.</p></li>
+      <li class="rv"><h3>Ventes de caisse</h3><p>L'export de la semaine est repris tout seul. Personne n'a rien à recopier.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -340,8 +338,8 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 
 <section class="band nom" style="padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)">
   <div class="in rv" style="max-width:760px">
-    <p class="sur">Pourquoi « Picom » ?</p>
-    <p style="font-size:clamp(17px,1.4vw,20px);color:var(--platine)">Picom vient de « pick » (choisir, prélever vite — le geste de la préparation de commande, comme on pioche un produit dans un rayon) et de « com » (commande). Le « pic » évoque aussi la pointe, la vivacité. Un nom court, léger, facile à dire : on pioche, c'est commandé. Picom, c'est la commande des fruits et légumes rendue simple et rapide — on dit ou on choisit son stock, et la commande est prête.</p>
+    <p class="sur" style="color:#fff">Pourquoi « Picom » ?</p>
+    <p style="font-size:15px;line-height:1.7;color:#fff">Picom vient de « pick » (choisir, prélever vite — le geste de la préparation de commande, comme on pioche un produit dans un rayon) et de « com » (commande). Le « pic » évoque aussi la pointe, la vivacité. Un nom court, léger, facile à dire : on pioche, c'est commandé. Picom, c'est la commande des fruits et légumes rendue simple et rapide — on dit ou on choisit son stock, et la commande est prête.</p>
   </div>
 </section>
 
