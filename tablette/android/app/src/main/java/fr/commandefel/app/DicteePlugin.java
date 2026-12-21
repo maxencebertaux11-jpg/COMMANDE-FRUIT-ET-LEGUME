@@ -41,7 +41,7 @@ public class DicteePlugin extends Plugin {
     @PermissionCallback
     private void apresPermission(PluginCall call) {
         if (getPermissionState("micro") == PermissionState.GRANTED) lancer(call);
-        else call.reject("Autorisez le micro pour dicter (Paramètres de la tablette › Applications › Commande FEL › Autorisations).");
+        else call.reject("Autorisez le micro pour dicter (Paramètres de la tablette › Applications › Picom › Autorisations).");
     }
 
     private void lancer(PluginCall call) {
@@ -61,6 +61,8 @@ public class DicteePlugin extends Plugin {
                 intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "fr-FR");
                 intent.putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true);
                 intent.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1);
+                // Sans internet : utiliser le français téléchargé sur la tablette (reconnaissance hors connexion).
+                if (call.getBoolean("horsLigne", false)) intent.putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true);
                 // Laisser le temps de compter entre deux produits.
                 intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 2500);
                 intent.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 2500);

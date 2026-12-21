@@ -1,5 +1,5 @@
 {
-  "version": "0.3.31",
-  "fichier": "commande-fel-0.3.31.asar",
-  "notes": "Mises à jour cherchées sur le site picom-app.com (les anciennes adresses restent en secours)."
+  "version": "0.3.32",
+  "fichier": "commande-fel-0.3.32.asar",
+  "notes": "Tablette : si internet manque, la dictée bascule toute seule sur le français téléchargé sur la tablette, et sinon explique comment le télécharger."
 }
