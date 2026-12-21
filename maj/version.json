@@ -1,5 +1,5 @@
 {
-  "version": "0.3.32",
-  "fichier": "commande-fel-0.3.32.asar",
-  "notes": "Tablette : si internet manque, la dictée bascule toute seule sur le français téléchargé sur la tablette, et sinon explique comment le télécharger."
+  "version": "0.3.34",
+  "fichier": "commande-fel-0.3.34.asar",
+  "notes": "Tablette : plein écran (les boutons d'Android sont cachés, un glissement depuis le bord les fait revenir) et la dictée garde ce qui a été dit même quand la tablette coupe la phrase."
 }
