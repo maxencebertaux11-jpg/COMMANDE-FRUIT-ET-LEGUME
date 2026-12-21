@@ -403,7 +403,7 @@ footer .logo-pied img{display:block;height:26px;width:auto}
   // Installateurs hébergés dans Cloudflare R2 (bucket picom-telechargements), à l'adresse telecharger.picom-app.com.
   const base = 'https://telecharger.picom-app.com/';
   const fichiers = { mac: 'Picom-Mac.zip', windows: 'Picom-Windows.zip' };
-  const version = '0.3.6';
+  const version = '0.3.30';
   for (const [nom, f] of Object.entries(fichiers)) {
     document.getElementById('dl-' + nom).href = base + f;
     document.querySelector(`[data-v="${nom}"]`).textContent = 'version ' + version;
