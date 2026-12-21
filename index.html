@@ -177,7 +177,8 @@ body.sans-gl #ciel{display:block}
 .dl .tete{text-align:center;max-width:760px;margin:0 auto}
 .dl .tete h2{margin:0 auto;max-width:20ch;font-size:clamp(30px,4vw,54px)}
 .dl .tete p{margin:20px auto 0;max-width:46ch}
-.plateformes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:52px}
+.plateformes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:52px}
+@media(max-width:1100px){.plateformes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .plateforme{display:flex;flex-direction:column;gap:6px;padding:30px 28px;border-radius:22px;background:rgba(16,24,32,.55);border:1px solid rgba(184,208,222,.2);backdrop-filter:blur(10px)}
 .plateforme h3{font-size:22px}
 .plateforme p{color:var(--acier);font-size:15px;margin-bottom:20px}
@@ -185,7 +186,7 @@ body.sans-gl #ciel{display:block}
 .plateforme.bientot .dl-btn{background:transparent;color:var(--acier);border:1.5px solid rgba(184,208,222,.3);pointer-events:none}
 .plateforme.bientot .dl-btn::after{display:none}
 .accord{text-align:center;font-size:14px;color:var(--acier);margin-top:26px}
-.install{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:64px;padding-top:40px;border-top:1px solid rgba(184,208,222,.15)}
+.install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:64px;padding-top:40px;border-top:1px solid rgba(184,208,222,.15)}
 .install h3{font-size:16px;margin-bottom:10px}
 .install ol{margin:0;padding-left:20px;font-size:15px;color:var(--acier)}
 .install li{margin:5px 0}
@@ -210,6 +211,7 @@ footer .logo-pied img{display:block;height:26px;width:auto}
     <a class="l" href="#video">Vidéo</a>
     <a class="l" href="#fonctionnement">Fonctionnement</a>
     <a class="l" href="#securite">Sécurité</a>
+    <a class="l" href="dictee/">Téléphone</a>
     <a class="dl-btn" href="#telecharger">Télécharger</a>
   </div>
 </nav>
@@ -317,6 +319,7 @@ footer .logo-pied img{display:block;height:26px;width:auto}
       <div class="plateforme rv"><h3>Mac</h3><p>Puce Apple, M1 et suivantes · <span data-v="mac"></span></p><a class="dl-btn" id="dl-mac" href="#telecharger">Télécharger pour Mac</a></div>
       <div class="plateforme rv"><h3>Windows</h3><p>Windows 10 ou 11, 64 bits · <span data-v="windows"></span></p><a class="dl-btn" id="dl-windows" href="#telecharger">Télécharger pour Windows</a></div>
       <div class="plateforme bientot rv" id="pf-android"><h3>Tablette Android</h3><p>Compter en rayon et commander · <span data-v="android">bientôt</span></p><a class="dl-btn" id="dl-android" aria-disabled="true">Bientôt</a></div>
+      <div class="plateforme rv" id="pf-telephone"><h3>Téléphone</h3><p>iPhone et Android · la dictée du stock, sans rien installer</p><a class="dl-btn" href="dictee/">Ouvrir sur le téléphone</a></div>
     </div>
     <p class="accord">En téléchargeant Picom, vous acceptez ses <a href="conditions.html">conditions d'utilisation</a>. Le logiciel est protégé : sa copie, sa revente et sa décompilation sont interdites. Une fois installé, il se met à jour tout seul.</p>
     <div class="install">
@@ -331,6 +334,10 @@ footer .logo-pied img{display:block;height:26px;width:auto}
       <div>
         <h3>Installation sur tablette Android</h3>
         <ol><li>Sur la tablette, ouvrez ce site dans Chrome et touchez « Télécharger ».</li><li>Ouvrez le fichier téléchargé. Android demande d'autoriser Chrome à installer des applis : touchez « Paramètres », activez « Autoriser cette source », puis revenez.</li><li>Touchez « Installer ». Si Play Protect prévient que l'appli est inconnue, touchez « Installer quand même ». Les mises à jour se proposent ensuite dans l'appli.</li></ol>
+      </div>
+      <div>
+        <h3>Dictée sur téléphone</h3>
+        <ol><li>Sur le téléphone, ouvrez picom-app.com/dictee (Safari sur iPhone, Chrome sur Android).</li><li>iPhone : bouton Partager, puis « Sur l'écran d'accueil ». Android : menu ⋮, puis « Ajouter à l'écran d'accueil ».</li><li>Connectez-vous avec votre compte Picom et autorisez le micro. Le stock dicté arrive dans le stock du jour, sur l'ordinateur et la tablette.</li></ol>
       </div>
     </div>
   </div>
