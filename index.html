@@ -20,8 +20,8 @@
 @font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(polices/manrope-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(polices/manrope-latin-700-normal.woff2) format("woff2")}
 /* Palette : uniquement ces cinq couleurs (avec parfois de la transparence). */
-:root{--encre:#101820;--charbon:#354B60;--acier:#7394AC;--ciel:#B8D0DE;--platine:#F0F5F7;--sang:#FF9F1C}
-/* Couleur d'accent : uniquement pour l'information la plus importante (15 à 20 minutes). */
+:root{--encre:#101820;--charbon:#354B60;--acier:#7394AC;--ciel:#B8D0DE;--platine:#F0F5F7;--sang:#FF9F1C;--rouge:#E0182D}
+/* Couleur d'accent ambre : seulement les chiffres clés (15 à 20 minutes, trois fois plus juste, 17 %). */
 .r{color:var(--sang);font-weight:700}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth;background:var(--encre)}
@@ -128,17 +128,52 @@ body.sans-gl #ciel{display:block}
 .clair{background:linear-gradient(165deg,var(--ciel) 0%,var(--platine) 45%,var(--platine) 60%,var(--ciel) 100%);color:var(--charbon)}
 .clair h2,.clair h3{color:var(--encre)}
 .clair .sur{color:var(--acier)}
-.etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:52px;perspective:1200px}
-.etapes article{padding:34px 30px;border-radius:22px;background:#fff0;background:var(--platine);border:1px solid var(--ciel);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s;transform-style:preserve-3d}
-.etapes article:hover{transform:rotateX(5deg) rotateY(-5deg) translateY(-8px);box-shadow:0 30px 60px -25px rgba(53,75,96,.45)}
-.etapes .num{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:16px;background:var(--encre);color:var(--ciel);font:700 22px Sora;margin-bottom:24px}
-.etapes article:nth-child(2) .num{background:var(--charbon);color:var(--platine)}
-.etapes article:nth-child(3) .num{background:var(--acier);color:var(--encre)}
-.etapes h3{font-size:22px;margin-bottom:10px}
-.captures{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:56px}
-.capture{border-radius:18px;overflow:hidden;border:1px solid var(--ciel);background:var(--platine);box-shadow:0 30px 70px -35px rgba(16,24,32,.5)}
-.capture img{width:100%;height:auto;aspect-ratio:1120/1000;object-fit:cover;object-position:top}
-@media(max-width:900px){.etapes,.captures{grid-template-columns:minmax(0,1fr)}}
+/* Fonctionnement : une seule tablette au centre ; en descendant, son écran passe du stock à la commande puis à B to Bio. */
+.scenes{position:relative;height:330vh}
+.scene-fixe{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding:74px max(5vw,18px) 24px;overflow:hidden}
+.scene-grille{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.scene-texte h2{margin-bottom:40px}
+.mots{list-style:none;margin:0;padding:0;display:grid;gap:26px}
+.mots li{opacity:.28;transition:opacity .6s cubic-bezier(.2,.7,.2,1)}
+.mots b{display:block;font:600 clamp(26px,3.2vw,44px)/1.05 Sora,sans-serif;letter-spacing:-.03em;color:var(--platine);transition:color .6s}
+.mots span{display:block;max-height:0;overflow:hidden;opacity:0;max-width:40ch;font-size:16px;color:var(--ciel);transition:max-height .7s cubic-bezier(.2,.7,.2,1),opacity .5s,margin .7s}
+.mots li.allume{opacity:1}
+.mots li.allume span{max-height:8em;opacity:1;margin-top:10px}
+.jauge{margin-top:36px;height:2px;max-width:320px;background:rgba(184,208,222,.18);border-radius:2px;overflow:hidden}
+.jauge i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acier),var(--platine))}
+.scene-tablette{position:relative;display:flex;justify-content:center;perspective:1600px}
+.halo{position:absolute;inset:6% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(184,208,222,.45),rgba(115,148,172,.18) 55%,transparent);filter:blur(30px);pointer-events:none}
+.tablette{position:relative;height:min(76vh,760px);aspect-ratio:1120/1666;padding:14px;border-radius:38px;background:linear-gradient(150deg,#2a3a4b,#101820 55%,#1c2835);box-shadow:0 0 0 1px rgba(184,208,222,.22),inset 0 0 0 1px rgba(240,245,247,.08),0 60px 120px -40px rgba(0,0,0,.8),0 30px 80px -30px rgba(115,148,172,.5);transform:rotateY(var(--ry,-10deg)) rotateX(var(--rx,4deg));transform-style:preserve-3d;will-change:transform}
+.vitre{position:relative;width:100%;height:100%;border-radius:26px;overflow:hidden;background:#f4f6f9}
+.ecran-tab{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.03);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.ecran-tab.montre{opacity:1;transform:none}
+.reflet{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.06) 28%,transparent 42%,transparent 70%,rgba(255,255,255,.05) 100%);mix-blend-mode:screen}
+/* Troisième écran dessiné (récapitulatif de l'appli) : tailles relatives à la largeur de la tablette. */
+.maquette{container-type:inline-size;background:#f4f6f9;color:#0d1b2e;font-family:Inter,Manrope,system-ui,sans-serif;padding:7cqw 6cqw;display:flex;flex-direction:column;gap:3cqw}
+.m-tete{display:flex;justify-content:space-between;align-items:center;font-size:5.4cqw;color:#013470;font-weight:600}
+.m-tete em{font-style:normal;font-size:3.4cqw;color:#1e7b4f;font-weight:500}
+.m-resume{font-size:3.6cqw;color:#5a6778;padding-bottom:2cqw;border-bottom:1px solid #e1e6ed}
+.maquette ul{list-style:none;margin:0;padding:0;display:grid;gap:2.2cqw}
+.maquette li{display:grid;grid-template-columns:1fr auto;gap:.8cqw 3cqw;align-items:center;padding:3cqw 3.4cqw;background:#fff;border:1px solid #e1e6ed;border-left:3px solid #1e7b4f;border-radius:6px;font-size:3.9cqw}
+.maquette li b{font-size:4.4cqw;text-align:right}
+.m-ok{font-style:normal;font-size:3cqw;color:#1e7b4f}
+.m-prix{font-style:normal;justify-self:end;font-size:3cqw;font-weight:600;padding:.4cqw 2cqw;border-radius:99px}
+.m-prix.bas{background:#e8f4ee;color:#1e7b4f}.m-prix.moyen{background:#fff4e5;color:#b54708}.m-prix.cher{background:#fdecea;color:#b42318}
+.m-fin{margin-top:auto;font-size:3.6cqw;color:#013470;background:#eef2f8;padding:3.4cqw;border-radius:6px}
+@media(max-width:900px){
+  .scenes{height:300vh}
+  .scene-fixe{padding-top:84px;align-items:flex-start}
+  .scene-grille{grid-template-columns:minmax(0,1fr);gap:22px}
+  .scene-texte h2{display:none}
+  .scene-texte .sur{margin-bottom:6px}
+  .mots{grid-template-columns:repeat(3,auto);justify-content:start;gap:18px}
+  .mots b{font-size:20px}
+  .mots span{display:none}
+  .jauge{margin-top:12px}
+  .tablette{height:min(64vh,620px);padding:10px;border-radius:30px}
+  .vitre{border-radius:21px}
+}
+@media (prefers-reduced-motion:reduce){.tablette{transform:none}}
 
 /* Plus : une liste simple, comme dans un journal */
 .plus .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -196,6 +231,7 @@ footer{padding:32px max(5vw,18px);border-top:1px solid rgba(184,208,222,.12);fon
 footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center}
 footer .logo-pied{display:inline-block}
 footer .logo-pied img{display:block;height:26px;width:auto}
+footer .mention,footer .mention a{color:var(--rouge)}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.lecteur .cadre{transform:none}}
 </style>
@@ -252,18 +288,42 @@ footer .logo-pied img{display:block;height:26px;width:auto}
   </div>
 </section>
 
-<section class="band clair" id="fonctionnement">
-  <div class="in">
-    <p class="sur">Fonctionnement</p>
-    <h2 class="rv">Trois gestes, et la commande est prête</h2>
-    <div class="etapes">
-      <article class="rv"><span class="num">1</span><h3>Compter</h3><p>Vous faites le tour du rayon et vous dites ce qui reste : « poireaux 3, plus de fenouil ». Picom range chaque quantité au bon endroit. S'il hésite, il vous le montre, et rien n'est enregistré sans vous.</p></article>
-      <article class="rv"><span class="num">2</span><h3>Vérifier</h3><p>La commande vous attend déjà : elle s'appuie sur vos ventes, le stock, ce qui arrive et la météo. Touchez une quantité, Picom vous dit pourquoi.</p></article>
-      <article class="rv"><span class="num">3</span><h3>Envoyer</h3><p>Picom remplit B to Bio et relit chaque ligne, en vous signalant les prix au kilo plus chers ou plus bas que d'habitude. Le bouton « Commander », c'est vous qui le cliquez.</p></article>
-    </div>
-    <div class="captures">
-      <div class="capture rv"><img src="stock.jpg" width="1120" height="1666" loading="lazy" alt="L'écran Stock : la liste des produits en rayon et les quantités tapées."></div>
-      <div class="capture rv"><img src="commande.jpg" width="1120" height="1666" loading="lazy" alt="L'écran Commande : chaque produit avec sa quantité proposée et son explication."></div>
+<section class="scenes" id="fonctionnement" aria-label="Fonctionnement">
+  <div class="scene-fixe">
+    <div class="in scene-grille">
+      <div class="scene-texte">
+        <p class="sur">Fonctionnement</p>
+        <h2>Du rayon à B to Bio, sur un seul écran</h2>
+        <ol class="mots" id="mots">
+          <li class="allume"><b>Le stock</b><span>On fait le tour du rayon et on dit ce qui reste : « poireaux 3, plus de fenouil ». Rien n'est enregistré sans vous.</span></li>
+          <li><b>La commande</b><span>Elle vous attend déjà, d'après vos ventes, le stock, ce qui arrive et la météo. Touchez une quantité : Picom dit pourquoi.</span></li>
+          <li><b>B to Bio</b><span>Picom remplit la mercuriale et relit chaque ligne, prix au kilo à l'appui. Le bouton « Commander », c'est vous.</span></li>
+        </ol>
+        <div class="jauge" aria-hidden="true"><i id="jauge"></i></div>
+      </div>
+      <div class="scene-tablette">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="tablette" id="tablette">
+          <div class="vitre">
+            <img class="ecran-tab montre" src="stock.jpg" width="1120" height="1666" alt="L'écran Stock : les produits du rayon et les quantités comptées.">
+            <img class="ecran-tab" src="commande.jpg" width="1120" height="1666" loading="lazy" alt="L'écran Commande : chaque produit avec sa quantité proposée et son explication.">
+            <div class="ecran-tab maquette" role="img" aria-label="Le récapitulatif : chaque ligne remplie dans B to Bio, vérifiée, avec son prix au kilo.">
+              <div class="m-tete"><span>Récapitulatif</span><em>● Mercuriale ouverte</em></div>
+              <p class="m-resume">41 produits · 67 colis remplis</p>
+              <ul>
+                <li><span>Brocoli</span><b>3</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix bas">3,20 €/kg</i></li>
+                <li><span>Carotte lavée</span><b>5</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix moyen">1,45 €/kg</i></li>
+                <li><span>Champ. Blonds/Bruns</span><b>5</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix cher">7,90 €/kg</i></li>
+                <li><span>Poireau</span><b>4</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix moyen">2,60 €/kg</i></li>
+                <li><span>Clémentine Corse</span><b>6</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix bas">2,95 €/kg</i></li>
+                <li><span>Pomme Golden</span><b>2</b><i class="m-ok">Rempli et vérifié</i><i class="m-prix moyen">2,40 €/kg</i></li>
+              </ul>
+              <p class="m-fin">Tout est rempli. Relisez, puis cliquez « Commander » dans B to Bio.</p>
+            </div>
+            <div class="reflet" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -283,8 +343,8 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 <section class="band precision" id="precision">
   <div class="in">
     <div class="haut">
-      <div><p class="sur" style="color:var(--ciel)">Précision</p><h2 class="rv">Une prévision trois fois plus juste que le cadencier</h2></div>
-      <div class="rv"><div class="chiffre">17 %</div><p class="legende">d'écart médian entre les ventes prévues et les ventes réelles, avec les ventes de caisse.</p></div>
+      <div><p class="sur" style="color:var(--ciel)">Précision</p><h2 class="rv">Une prévision <span class="r">trois fois plus juste</span> que le cadencier</h2></div>
+      <div class="rv"><div class="chiffre r">17 %</div><p class="legende">d'écart médian entre les ventes prévues et les ventes réelles, avec les ventes de caisse.</p></div>
     </div>
     <div class="comparaison rv">
       <div><span>Cadencier tel quel</span><b style="--l:100%"></b><span>52 %</span></div>
@@ -353,7 +413,7 @@ footer .logo-pied img{display:block;height:26px;width:auto}
 <footer>
   <div class="in">
     <span class="logo-pied"><img src="picom-logo-clair.svg" alt="Picom" width="90" height="40"></span>
-    <span>Un outil indépendant, imaginé dans un magasin pour les équipes fruits et légumes. Il n'est pas édité par Biocoop. · <a href="conditions.html">Conditions d'utilisation</a></span>
+    <span class="mention">Un outil indépendant, imaginé dans un magasin pour les équipes fruits et légumes. Il n'est pas édité par Biocoop. · <a href="conditions.html">Conditions d'utilisation</a></span>
   </div>
 </footer>
 
@@ -432,6 +492,26 @@ footer .logo-pied img{display:block;height:26px;width:auto}
     cadre.style.setProperty('--ech', calme ? '1' : String(0.92 + 0.08 * x));
   };
   addEventListener('scroll', pencher, { passive: true }); addEventListener('resize', pencher); pencher();
+  // Fonctionnement : la position dans la section choisit l'écran de la tablette et le mot allumé ; la tablette pivote un peu.
+  const scenes = document.getElementById('fonctionnement');
+  const ecrans = scenes.querySelectorAll('.ecran-tab');
+  const mots = scenes.querySelectorAll('#mots li');
+  const jauge = document.getElementById('jauge');
+  const tablette = document.getElementById('tablette');
+  let etape = -1;
+  const scene = () => {
+    const r = scenes.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+    const i = Math.min(2, Math.floor(p * 3));
+    if (i !== etape) {
+      etape = i;
+      ecrans.forEach((e, k) => e.classList.toggle('montre', k === i));
+      mots.forEach((m, k) => m.classList.toggle('allume', k === i));
+    }
+    jauge.style.width = `${Math.round(p * 100)}%`;
+    if (!calme) { tablette.style.setProperty('--ry', `${(-10 + 20 * p).toFixed(2)}deg`); tablette.style.setProperty('--rx', `${(4 - 3 * p).toFixed(2)}deg`); }
+  };
+  addEventListener('scroll', scene, { passive: true }); addEventListener('resize', scene); scene();
   // Apparitions au défilement.
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } }), { threshold: 0.15 });
   document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 90}ms`; io.observe(el); });
