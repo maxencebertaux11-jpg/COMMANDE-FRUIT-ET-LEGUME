@@ -1,0 +1,228 @@
+12-23 09:57:49.086   506   771 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10141, mPackageName='fr.commandefel.app, mAppProcessToken='null'}
+12-23 09:57:49.274   506   917 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=fr.commandefel.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-23 09:57:49.516   506   535 I ActivityManager: Start proc 1974:fr.commandefel.app/u0a141 for next-top-activity {fr.commandefel.app/fr.commandefel.app.MainActivity}
+12-23 09:57:49.566   506  1745 D CoreBackPreview: Window{9532d9 u0 Splash Screen fr.commandefel.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4fdbcaa, mPriority=0, mIsAnimationCallback=false}
+12-23 09:57:49.851  1053  1097 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{org.chromium.webview_shell/org.chromium.webview_shell.WebViewBrowserActivity}
+12-23 09:57:49.885  1974  1974 W ziparchive: Unable to open '/data/app/~~rFPd3Up8oTBFDay7bcm4pg==/fr.commandefel.app-Kz3SWqTaMsMirt3Gy54AJg==/base.dm': No such file or directory
+12-23 09:57:49.885  1974  1974 W ziparchive: Unable to open '/data/app/~~rFPd3Up8oTBFDay7bcm4pg==/fr.commandefel.app-Kz3SWqTaMsMirt3Gy54AJg==/base.dm': No such file or directory
+12-23 09:57:50.050  1007  1007 D CarrierSvcBindHelper: onPackageAdded: fr.commandefel.app
+12-23 09:57:50.082  1007  1263 D ImsResolver: maybeAddedImsService, packageName: fr.commandefel.app
+12-23 09:57:50.084  1007  1007 D CarrierSvcBindHelper: onPackageModified: fr.commandefel.app
+12-23 09:57:50.106  1007  1263 D ImsResolver: maybeAddedImsService, packageName: fr.commandefel.app
+12-23 09:57:50.121   506   523 V WindowManager:     info={id=5 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{b4f94a4 Task{253d5ad #8 type=standard A=10141:fr.commandefel.app}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x95c5e62 sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0}]}
+12-23 09:57:50.594   800   800 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: fr.commandefel.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-23 09:57:50.672  1974  1974 D nativeloader: Configuring clns-6 for other apk /data/app/~~rFPd3Up8oTBFDay7bcm4pg==/fr.commandefel.app-Kz3SWqTaMsMirt3Gy54AJg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~rFPd3Up8oTBFDay7bcm4pg==/fr.commandefel.app-Kz3SWqTaMsMirt3Gy54AJg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/fr.commandefel.app
+12-23 09:57:50.703  1974  1974 V GraphicsEnvironment: ANGLE GameManagerService for fr.commandefel.app: false
+12-23 09:57:50.703  1974  1974 V GraphicsEnvironment: fr.commandefel.app is not listed in per-application setting
+12-23 09:57:50.932   506   558 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7619684 com.android.camera2/10105} BLOCKED
+12-23 09:57:50.932   506   558 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7449469 com.android.calendar/10100} BLOCKED
+12-23 09:57:50.932   506   558 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{fa15eee com.android.inputmethod.latin/10109} BLOCKED
+12-23 09:57:50.932   506   558 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{cb61f8f com.android.cellbroadcastreceiver.module/10122} BLOCKED
+12-23 09:57:51.100   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{9cf202c com.android.cts.priv.ctsshim/10131} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7064af5 com.android.uwb.resources/10125} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{702c08a com.android.internal.display.cutout.emulation.corner/10035} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{79236fb com.android.internal.display.cutout.emulation.double/10010} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7241318 com.android.healthconnect.controller/10120} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{4bda171 com.android.health.connect.backuprestore/10121} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{a545b56 com.android.internal.systemui.navbar.gestural_wide_back/10045} BLOCKED
+12-23 09:57:51.101   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{44347d7 com.android.virtualmachine.res/10119} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{6be0da9 com.android.carrierconfig.auto_generated_rro_vendor__/10052} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{cb7f2e com.android.systemui.emulation.pixel_3_xl/10018} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{2f95acf com.android.systemui.emulation.pixel_4_xl/10039} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{8f0ec5c com.android.systemui.emulation.pixel_fold/10016} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{1c0db65 com.android.htmlviewer/10091} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{714603a com.android.quicksearchbox/10106} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{fdad4eb com.android.federatedcompute.services/10136} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5ce7248 com.android.networkstack.tethering.emulator/10031} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b68c8e1 com.android.internal.emulation.pixel_3a_xl/10006} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7d84606 com.android.internal.emulation.pixel_6_pro/10013} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b0fd4c7 com.android.internal.emulation.pixel_7_pro/10040} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{17c6af4 com.android.internal.emulation.pixel_8_pro/10029} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{748121d com.android.internal.emulation.pixel_3a/10047} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{ea2bc92 com.android.internal.emulation.pixel_4a/10000} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{baaf663 com.android.internal.emulation.pixel_6a/10044} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{26f4260 com.android.internal.emulation.pixel_7a/10025} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5d8b319 com.android.safetycenter.resources/10123} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{22c0fde com.android.simappdialog/10077} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{d4c95bf com.android.connectivity.resources/10133} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{ff6248c com.android.internal.display.cutout.emulation.hole/10019} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b3867d5 com.android.internal.display.cutout.emulation.tall/10038} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{a654bea com.android.modulemetadata/10097} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b3ecedb com.android.internal.systemui.navbar.threebutton/10037} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{526fd78 com.android.wifi.dialog/10139} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5a4ac51 com.android.contacts/10095} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7619684 com.android.camera2/10105} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b443cb6 com.android.launcher3/10112} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{1517db7 com.android.systemui.auto_generated_rro_vendor__/10056} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{68a7924 com.android.internal.systemui.navbar.twobutton/10030} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{fb6bc8d com.android.settings.intelligence/10093} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7449469 com.android.calendar/10100} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{4f6e42 com.android.internal.systemui.navbar.gestural_extra_wide_back/10012} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{e763e53 com.android.systemui.emulation.pixel_3/10048} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{6880390 com.android.systemui.emulation.pixel_4/10049} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{a5f9489 com.android.systemui.emulation.pixel_5/10046} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{4ea2c8e com.android.systemui.emulation.pixel_6/10008} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{51c6caf com.android.systemui.emulation.pixel_7/10036} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{491c8bc com.android.systemui.emulation.pixel_8/10043} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{aa3f045 com.android.printspooler/10079} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{560839a com.android.dreams.basic/10087} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{54d24cb com.android.rkpdapp/10128} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{310b4a8 com.android.internal.emulation.pixel_3/10011} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7184bc1 com.android.internal.emulation.pixel_4/10022} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{4b33f66 com.android.internal.emulation.pixel_5/10009} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c8742a7 com.android.internal.emulation.pixel_6/10017} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{107354 com.android.internal.emulation.pixel_7/10003} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{11ce2fd com.android.internal.emulation.pixel_8/10001} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{323ebf2 com.android.musicfx/10074} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{75b6243 com.android.providers.settings.auto_generated_rro_vendor__/10051} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{cab70c0 com.android.printservice.recommendation/10080} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5d9b1f9 com.android.dialer/10096} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{180d53e com.android.gallery3d/10107} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c7df9f com.android.wifi.resources/10138} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{f36d8ec com.android.theme.font.notoserifsource/10034} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{2fa74b5 com.android.internal.display.cutout.emulation.waterfall/10042} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{d31074a com.android.nearby.halfsheet/10134} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{fa15eee com.android.inputmethod.latin/10109} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b54d6bb com.android.internal.systemui.navbar.transparent/10033} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c2e97d8 org.chromium.webview_shell/10101} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b2aa731 com.android.systemui.emulation.pixel_3a_xl/10028} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{1004e16 com.android.systemui.emulation.pixel_6_pro/10050} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{ff02397 com.android.systemui.emulation.pixel_7_pro/10020} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{1e15984 com.android.systemui.emulation.pixel_8_pro/10023} BLOCKED
+12-23 09:57:51.106   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{651856d com.android.dreams.phototable/10098} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{6ab35a2 com.android.providers.partnerbookmarks/10085} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{e896233 com.android.wallpaper.livepicker/10068} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{cb61f8f com.android.cellbroadcastreceiver.module/10122} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{2dc89f0 com.android.phone.auto_generated_rro_vendor__/10054} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{98e0b69 com.android.apps.tag/10073} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{52b09ee com.android.imsserviceentitlement/10094} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c6dee8f com.android.internal.emulation.pixel_2_xl/10041} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{b18551c com.android.internal.emulation.pixel_3_xl/10007} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{2f2f525 com.android.internal.emulation.pixel_4_xl/10002} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{7c1d6fa com.android.internal.emulation.pixel_fold/10032} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c64e4ab com.android.bookmarkprovider/10088} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{be3a708 com.android.systemui.emulation.pixel_3a/10024} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{502bea1 com.android.systemui.emulation.pixel_4a/10021} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{9c668c6 com.android.systemui.emulation.pixel_6a/10027} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c8b2087 com.android.systemui.emulation.pixel_7a/10015} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{af014c3 com.android.cts.ctsshim/10132} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{a902bb4 com.android.connectivity.resources.goldfish.overlay/10055} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{deba3dd com.android.music/10102} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{3304b52 com.android.hotspot2.osulogin/10140} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5ef3e23 com.android.internal.systemui.navbar.gestural/10014} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{dde4f20 com.android.deskclock/10104} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{683a0d9 com.android.bluetoothmidiservice/10086} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{1e3ca9e com.android.wallpaperpicker/10099} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{9ed997f com.android.captiveportallogin/10078} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{6293d4c com.android.internal.systemui.navbar.gestural_narrow_back/10005} BLOCKED
+12-23 09:57:51.107   506  1530 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{5047195 android.auto_generated_rro_vendor__/10053} BLOCKED
+12-23 09:57:51.145  1974  2136 I cr_VariationsUtils: Failed reading seed file "/data/user/0/fr.commandefel.app/app_webview/variations_seed_new"
+12-23 09:57:51.145  1974  2136 I cr_VariationsUtils: Failed reading seed file "/data/user/0/fr.commandefel.app/app_webview/variations_seed"
+12-23 09:57:51.271   506   535 I ActivityManager: Start proc 2145:com.android.webview:webview_service/u0a103 for service {com.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-23 09:57:51.320   506   535 I ActivityManager: Start proc 2178:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {fr.commandefel.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-23 09:57:51.380  1974  2153 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-23 09:57:51.607  1974  1974 D Capacitor: Starting BridgeActivity
+12-23 09:57:51.634  1974  1974 D Capacitor: Registering plugin instance: CapacitorCookies
+12-23 09:57:51.642  1974  1974 D Capacitor: Registering plugin instance: WebView
+12-23 09:57:51.643  1974  1974 D Capacitor: Registering plugin instance: CapacitorHttp
+12-23 09:57:51.646  1974  1974 D Capacitor: Registering plugin instance: SystemBars
+12-23 09:57:51.650  1974  1974 D Capacitor: Registering plugin instance: BtoBio
+12-23 09:57:51.657  1974  1974 I BtoBio  : création de la vue B to Bio
+12-23 09:57:51.688  2178  2178 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=1 isBundle=false processName=com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-23 09:57:51.747  1974  1974 D Capacitor: Registering plugin instance: Dictee
+12-23 09:57:51.749  1974  1974 D Capacitor: Registering plugin instance: App
+12-23 09:57:51.756  1974  1974 D Capacitor: Registering plugin instance: Browser
+12-23 09:57:51.765  1974  1974 D Capacitor: Registering plugin instance: Preferences
+12-23 09:57:51.811  1053  1097 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{org.chromium.webview_shell/org.chromium.webview_shell.WebViewBrowserActivity}
+12-23 09:57:51.817  1053  1097 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.commandefel.app/fr.commandefel.app.MainActivity}
+12-23 09:57:51.887  1974  1974 W Capacitor: Unable to read file at path public/plugins
+12-23 09:57:51.948  1974  1974 D Capacitor: Loading app at https://localhost
+12-23 09:57:52.022  1974  1974 D Capacitor: App started
+12-23 09:57:52.029  1974  1974 D Capacitor/AppPlugin: Firing change: true
+12-23 09:57:52.029  1974  1974 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-23 09:57:52.029  1974  1974 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-23 09:57:52.031   506   889 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{c2e97d8 org.chromium.webview_shell/10101} BLOCKED
+12-23 09:57:52.035  1974  1974 E Capacitor/BrowserPlugin: Error binding to custom tabs service
+12-23 09:57:52.035  1974  1974 D Capacitor: App resumed
+12-23 09:57:52.049  1974  2149 D Capacitor: Handling local request: https://localhost/
+12-23 09:57:52.112   506   719 D CoreBackPreview: Window{7a7b36c u0 fr.commandefel.app/fr.commandefel.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ba1157a, mPriority=0, mIsAnimationCallback=false}
+12-23 09:57:52.452  1974  2218 W chromium: [WARNING:display_webview.cc(32)] WebView overlays are enabled!
+12-23 09:57:52.572   506   523 W ziparchive: Unable to open '/data/app/~~rFPd3Up8oTBFDay7bcm4pg==/fr.commandefel.app-Kz3SWqTaMsMirt3Gy54AJg==/base.dm': No such file or directory
+12-23 09:57:52.573   506   523 I ActivityTaskManager: Displayed fr.commandefel.app/.MainActivity for user 0: +3s417ms
+12-23 09:57:52.634   506  1690 W InputManager-JNI: Input channel object '9532d9 Splash Screen fr.commandefel.app (client)' was disposed without first being removed with the input manager!
+12-23 09:57:52.653   506  2059 D CoreBackPreview: Window{9532d9 u0 Splash Screen fr.commandefel.app EXITING}: Setting back callback null
+12-23 09:57:52.730  1974  2149 D Capacitor: Handling local request: https://localhost/assets/index-DfsbeXp4.js
+12-23 09:57:53.127   506   535 I ActivityManager: Start proc 2392:com.android.webview:webview_apk/u0a103 for service {com.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-23 09:57:53.213   506  1690 E ClipboardService: Denying clipboard access to fr.commandefel.app, application is not in focus nor is it a system service for user 0
+12-23 09:57:53.233   506  1530 E ClipboardService: Denying clipboard access to fr.commandefel.app, application is not in focus nor is it a system service for user 0
+12-23 09:57:53.689   506  1530 I ImeTracker: fr.commandefel.app:a7a05b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-23 09:57:53.689   506  1530 I ImeTracker: fr.commandefel.app:a7a05b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 09:57:53.869  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:57:53.873  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628877, pluginId: Preferences, methodName: keys
+12-23 09:57:53.884  1974  1974 V Capacitor: callback: 8628877, pluginId: Preferences, methodName: keys, methodData: {}
+12-23 09:57:53.943  1974  2149 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-23 09:57:53.960  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"keys":[]}
+12-23 09:57:53.961  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:57:53.961  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628878, pluginId: BtoBio, methodName: addListener
+12-23 09:57:53.962  1974  1974 V Capacitor: callback: 8628878, pluginId: BtoBio, methodName: addListener, methodData: {"eventName":"navigation"}
+12-23 09:57:53.962  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:57:53.964  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628879, pluginId: App, methodName: getInfo
+12-23 09:57:53.965  1974  1974 V Capacitor: callback: 8628879, pluginId: App, methodName: getInfo, methodData: {}
+12-23 09:57:54.073  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"name":"Picom","id":"fr.commandefel.app","build":"1","version":"0.0.1"}
+12-23 09:57:54.079  1974  2149 D Capacitor: Handling local request: https://localhost/assets/main-DZ_T3brD.js
+12-23 09:57:54.081  1974  2153 D Capacitor: Handling local request: https://localhost/assets/main-DYxHrqmL.css
+12-23 09:57:54.265  1974  1974 I BtoBio  : début https://btobio.biocoop.fr/be-to-bio/home/magasin
+12-23 09:57:54.266  1974  1974 V Capacitor/BtoBioPlugin: Notifying listeners for event navigation
+12-23 09:57:54.356  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"url":"https://btobio.biocoop.fr/be-to-bio/home/magasin"}
+12-23 09:57:54.452  1974  2149 D Capacitor: Handling local request: https://localhost/assets/inter-latin-400-normal-C38fXH4l.woff2
+12-23 09:57:54.491  1974  2149 D Capacitor: Handling local request: https://localhost/assets/michroma-latin-400-normal-4gS0VCia.woff2
+12-23 09:57:54.520  1974  2149 D Capacitor: Handling local request: https://localhost/assets/inter-latin-600-normal-LgqL8muc.woff2
+12-23 09:57:54.527  1974  2149 D Capacitor: Handling local request: https://localhost/assets/logo-BifYML0j.svg
+12-23 09:57:57.609  1974  2460 D ProfileInstaller: Installing profile for fr.commandefel.app
+12-23 09:57:58.325  1974  1974 I chromium: [INFO:CONSOLE(1)] "Statut de connexion : 🟢 En ligne", source: https://btobio.biocoop.fr/main.8ecf1d9e3186552b7f07.js (1)
+12-23 09:57:58.343  1974  1974 V Capacitor/BtoBioPlugin: Notifying listeners for event navigation
+12-23 09:57:58.348  1974  1974 V Capacitor/BtoBioPlugin: Notifying listeners for event navigation
+12-23 09:57:58.350  1974  1974 I BtoBio  : navigation acceptée https://btobio.biocoop.fr/auth/oauth2/authorize?response_type=code&client_id=b-to-bio&scope=openid%20offline_access%20profile&state=.44sj8585gv&redirect_uri=https://btobio.biocoop.fr/oauth2/authorize redirection=false
+12-23 09:57:58.352  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"url":"https://btobio.biocoop.fr/"}
+12-23 09:57:58.353  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"url":"https://btobio.biocoop.fr/login"}
+12-23 09:57:58.367  1974  1974 I chromium: [INFO:CONSOLE(1)] "wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': Incorrect response MIME type. Expected 'application/wasm'.", source: https://btobio.biocoop.fr/main.8ecf1d9e3186552b7f07.js (1)
+12-23 09:57:58.367  1974  1974 I chromium: [INFO:CONSOLE(1)] "falling back to ArrayBuffer instantiation", source: https://btobio.biocoop.fr/main.8ecf1d9e3186552b7f07.js (1)
+12-23 09:57:58.591  1974  1974 I BtoBio  : passage en https http://btobio.biocoop.fr/auth/login
+12-23 09:57:58.593  1974  1974 I BtoBio  : fin https://btobio.biocoop.fr/auth/oauth2/authorize?response_type=code&client_id=b-to-bio&scope=openid%20offline_access%20profile&state=.44sj8585gv&redirect_uri=https://btobio.biocoop.fr/oauth2/authorize
+12-23 09:57:58.774  1974  1974 I BtoBio  : début https://btobio.biocoop.fr/auth/login
+12-23 09:57:58.775  1974  1974 V Capacitor/BtoBioPlugin: Notifying listeners for event navigation
+12-23 09:57:58.779  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"url":"https://btobio.biocoop.fr/auth/login"}
+12-23 09:57:58.955  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:58.955  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:58.987  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:58.987  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.149  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.149  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.157  1974  1974 I BtoBio  : fin https://btobio.biocoop.fr/auth/login
+12-23 09:57:59.165  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.166  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.187  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:57:59.188  2178  2314 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-23 09:58:01.405   506   558 I AppsFilter: interaction: PackageSetting{8873497 fr.commandefel.app/10141} -> PackageSetting{8a9be5c com.android.rkpdapp/10128} BLOCKED
+12-23 09:58:29.964  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:58:29.965  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628880, pluginId: BtoBio, methodName: afficher
+12-23 09:58:29.966  1974  1974 V Capacitor: callback: 8628880, pluginId: BtoBio, methodName: afficher, methodData: {"visible":true,"gauche":560}
+12-23 09:58:29.973  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-23 09:58:30.081  1974  2218 W chromium: [WARNING:display_webview.cc(32)] WebView overlays are enabled!
+12-23 09:58:30.971  1974  1974 I BtoBio  : début https://btobio.biocoop.fr/auth/login
+12-23 09:58:30.973  1974  1974 V Capacitor/BtoBioPlugin: Notifying listeners for event navigation
+12-23 09:58:30.975  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"url":"https://btobio.biocoop.fr/auth/login"}
+12-23 09:58:31.529  1974  1974 I BtoBio  : fin https://btobio.biocoop.fr/auth/login
+12-23 09:58:55.541  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:58:55.542  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628881, pluginId: BtoBio, methodName: diagnostic
+12-23 09:58:55.542  1974  1974 V Capacitor: callback: 8628881, pluginId: BtoBio, methodName: diagnostic, methodData: {}
+12-23 09:58:55.561  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: {"existe":true,"visibilite":0,"decalage":0,"affichee":true,"x":1120,"y":0,"largeur":1440,"hauteur":1800,"url":"https://btobio.biocoop.fr/auth/login","parent":"ContentFrameLayout","rang":1,"enfants":2,"contenuLargeur":2560,"contenuHauteur":1800}
+12-23 09:58:56.712  1974  1974 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-23 09:58:56.713  1974  1974 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 8628882, pluginId: BtoBio, methodName: afficher
+12-23 09:58:56.713  1974  1974 V Capacitor: callback: 8628882, pluginId: BtoBio, methodName: afficher, methodData: {"visible":false,"gauche":560}
+12-23 09:58:56.723  1974  1974 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+  * Task{253d5ad #8 type=standard A=10141:fr.commandefel.app U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    topResumedActivity=ActivityRecord{64c38fb u0 fr.commandefel.app/.MainActivity t8}
+    * Hist  #0: ActivityRecord{64c38fb u0 fr.commandefel.app/.MainActivity t8}
+      packageName=fr.commandefel.app processName=fr.commandefel.app
+      app=ProcessRecord{b21d0db 1974:fr.commandefel.app/u0a141}
