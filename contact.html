@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Contact et devis · Picom</title>
+<meta name="description" content="Demandez un devis ou une démonstration de Picom pour votre magasin.">
+<style>
+@font-face{font-family:Sora;font-weight:600;font-display:swap;src:url(polices/sora-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Sora;font-weight:700;font-display:swap;src:url(polices/sora-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(polices/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(polices/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(polices/manrope-latin-700-normal.woff2) format("woff2")}
+/* Palette Picom, comme la page d'accueil. */
+:root{--encre:#101820;--charbon:#354B60;--acier:#7394AC;--ciel:#B8D0DE;--platine:#F0F5F7;--rouge:#E0182D}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;background:var(--encre)}
+body{margin:0;background:radial-gradient(120vw 80vh at -10% -10%,rgba(115,148,172,.28),transparent 60%),var(--encre);color:var(--ciel);font:16.5px/1.65 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2{margin:0;color:var(--platine);font-family:Sora,system-ui,sans-serif;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ciel);outline-offset:4px}
+nav{position:sticky;top:0;z-index:5;padding:0 max(5vw,18px);background:rgba(16,24,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(184,208,222,.12)}
+nav .in{max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:28px;height:74px}
+.marque{margin-right:auto;display:block}
+.marque img{display:block;height:34px;width:auto}
+nav .l{font-size:15px;color:var(--ciel);text-decoration:none;opacity:.85}
+nav .l:hover{opacity:1}
+nav .dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--platine);color:var(--encre);font:700 15px Sora,sans-serif;text-decoration:none}
+@media(max-width:720px){nav .l{display:none}}
+.contact{max-width:1140px;margin:0 auto;padding:clamp(48px,7vw,96px) max(5vw,18px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
+.contact h1{font-size:clamp(30px,4vw,48px);line-height:1.1;font-weight:700;margin-bottom:18px}
+.contact .lead{font-size:18px;max-width:42ch}
+.etapes{list-style:none;margin:36px 0 0;padding:0}
+.etapes li{padding:16px 0;border-top:1px solid rgba(184,208,222,.18)}
+.etapes b{display:block;color:var(--platine);font:600 17px Sora,sans-serif}
+.mail{margin-top:20px;font-size:15px}
+form{padding:clamp(22px,3vw,36px);border-radius:22px;background:rgba(16,24,32,.6);border:1px solid rgba(184,208,222,.2)}
+.champs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.champs .large{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:15px;color:var(--platine)}
+label small{font-weight:400;color:var(--ciel)}
+input,textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;border-radius:12px;border:1px solid rgba(184,208,222,.45);background:rgba(240,245,247,.06);color:var(--platine);font:16px/1.45 Manrope,system-ui,sans-serif}
+::placeholder{color:var(--ciel);opacity:.75}
+textarea{min-height:150px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--ciel);outline-offset:2px}
+.piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.envoyer{margin-top:24px;min-height:54px;padding:0 28px;border:0;border-radius:999px;background:var(--platine);color:var(--encre);font:700 16px Sora,sans-serif;cursor:pointer}
+.envoyer:hover{background:var(--ciel)}
+.envoyer:focus-visible{outline:3px solid var(--ciel);outline-offset:4px}
+.envoyer[disabled]{opacity:.6;cursor:default}
+.souci{margin-top:18px;padding:12px 14px;border-radius:12px;background:rgba(224,24,45,.18);color:#fff}
+.rgpd{margin-top:20px;font-size:14px;line-height:1.55}
+.merci h2{font-size:26px;margin-bottom:12px}
+[hidden]{display:none!important}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}.etapes{display:none}}
+@media(max-width:520px){.champs{grid-template-columns:minmax(0,1fr)}}
+footer{padding:32px max(5vw,18px);border-top:1px solid rgba(184,208,222,.12);font-size:14px}
+footer .in{max-width:1140px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center}
+footer img{display:block;height:26px;width:auto}
+footer .mention,footer .mention a{color:#fff}
+nav .cx{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(184,208,222,.35);color:var(--platine);font:600 15px Sora,sans-serif;text-decoration:none}nav .cx:hover{border-color:var(--ciel)}
+@media(max-width:720px){nav .in{gap:8px}nav .cx,nav .dl{padding:0 13px;font-size:14px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="in">
+    <a class="marque" href="index.html" aria-label="Picom, accueil"><img src="picom-logo-clair.svg" alt="Picom" width="112" height="50"></a>
+    <a class="l" href="index.html#fonctionnement">Fonctionnement</a>
+    <a class="l" href="index.html#securite">Sécurité</a>
+    <a class="l" href="dictee/">Téléphone</a>
+    <a class="l" href="contact.html">Contact</a>
+    <a class="cx" href="espace/">Connexion</a>
+    <a class="dl" href="index.html#telecharger">Télécharger</a>
+  </div>
+</nav>
+<main class="contact">
+  <div>
+    <h1>Demandez un devis</h1>
+    <p class="lead">Parlez-nous de votre magasin et de la façon dont la commande se fait aujourd'hui. Vous recevrez un devis adapté, sans engagement.</p>
+    <ol class="etapes">
+      <li><b>Vous écrivez</b>Quelques lignes suffisent.</li>
+      <li><b>On en parle</b>Par e-mail ou au téléphone, comme vous préférez.</li>
+      <li><b>Vous recevez le devis</b>Avec la mise en route : vos produits, vos jours de livraison, vos comptes.</li>
+    </ol>
+    <p class="mail">Vous pouvez aussi écrire à <a href="mailto:maxencebertaux11@gmail.com">maxencebertaux11@gmail.com</a>.</p>
+  </div>
+  <div>
+    <form id="formulaire" novalidate>
+      <div class="champs">
+        <label>Votre nom<input name="nom" autocomplete="name" maxlength="100" required></label>
+        <label>Votre magasin <small>(nom et ville)</small><input name="magasin" autocomplete="organization" maxlength="120"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+        <label>Téléphone <small>(facultatif)</small><input name="telephone" type="tel" autocomplete="tel" maxlength="30"></label>
+        <label class="large">Votre besoin<textarea name="message" maxlength="3000" required placeholder="Par exemple : nombre de commandes par semaine, logiciel de caisse, ce qui vous prend du temps."></textarea></label>
+      </div>
+      <div class="piege" aria-hidden="true"><label>Ne pas remplir<input name="site_web" tabindex="-1" autocomplete="off"></label></div>
+      <p class="souci" id="souci" role="alert" hidden></p>
+      <button class="envoyer" id="envoyer">Envoyer ma demande</button>
+      <p class="rgpd">Vos coordonnées servent uniquement à vous répondre et à préparer le devis. Elles sont effacées au bout de 3 ans au plus et ne sont jamais vendues. Pour les consulter, les corriger ou les faire effacer, écrivez à l'adresse ci-dessus. <a href="conditions.html#contact">En savoir plus</a></p>
+    </form>
+    <div class="merci" id="merci" role="status" tabindex="-1" hidden>
+      <h2>C'est envoyé, merci !</h2>
+      <p>Votre demande est bien arrivée. La réponse viendra à l'adresse <strong id="adresse"></strong>.</p>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="in">
+    <img src="picom-logo-clair.svg" alt="Picom" width="90" height="40">
+    <span class="mention">Un outil indépendant, imaginé dans un magasin pour les équipes fruits et légumes. Il n'est pas édité par Biocoop. · <a href="contact.html">Contact et devis</a> · <a href="conditions.html">Conditions d'utilisation</a></span>
+  </div>
+</footer>
+<script>
+(() => {
+  const f = document.getElementById('formulaire'), souci = document.getElementById('souci'), bouton = document.getElementById('envoyer');
+  const debut = Date.now();
+  const dire = (t, champ) => { souci.textContent = t; souci.hidden = !t; if (champ) f.elements[champ].focus(); };
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f));
+    if (d.nom.trim().length < 2) return dire('Indiquez votre nom.', 'nom');
+    if (!f.elements.email.checkValidity() || !/\.[a-z]{2,}$/i.test(d.email.trim())) return dire('Vérifiez votre adresse e-mail.', 'email');
+    if (d.message.trim().length < 10) return dire('Écrivez quelques mots sur votre besoin.', 'message');
+    dire(''); bouton.disabled = true; bouton.textContent = 'Envoi…';
+    try {
+      const r = await fetch('https://gwpitivravbteckprugd.supabase.co/functions/v1/contact', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...d, duree: Date.now() - debut }),
+      });
+      const rep = await r.json().catch(() => ({}));
+      if (!r.ok || !rep.ok) throw new Error(rep.erreur || '');
+      document.getElementById('adresse').textContent = d.email.trim();
+      f.hidden = true; const m = document.getElementById('merci'); m.hidden = false; m.focus();
+    } catch (x) {
+      dire((x.name === 'Error' && x.message) || "Le message n'est pas parti. Vérifiez votre connexion et réessayez, ou écrivez à maxencebertaux11@gmail.com.");
+    } finally { bouton.disabled = false; bouton.textContent = 'Envoyer ma demande'; }
+  });
+})();
+</script>
+</body>
+</html>

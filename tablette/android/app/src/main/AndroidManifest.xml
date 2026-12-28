@@ -41,6 +41,8 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Dictée du stock : le micro, demandé seulement au premier appui sur le bouton micro. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Demandé par la page web de l'appli pour ouvrir le micro (dictée par IA). -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
 
     <!-- Android 11+ : voir le service de reconnaissance vocale (Google). -->
     <queries>

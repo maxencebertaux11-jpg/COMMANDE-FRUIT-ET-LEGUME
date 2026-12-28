@@ -1,5 +1,5 @@
 {
-  "version": "0.3.38",
-  "fichier": "commande-fel-0.3.38.asar",
-  "notes": "Sécurité : les données de votre magasin ne sont plus dans l'appli, elles arrivent après connexion (internet nécessaire à la première ouverture)"
+  "version": "0.3.40",
+  "fichier": "commande-fel-0.3.40.asar",
+  "notes": "Dictée comprise par une IA, un seul brouillon par mercuriale dans B to Bio, conditions d'utilisation mises à jour"
 }
