@@ -90,6 +90,8 @@ jobs:
           D="$RUNNER_TEMP/depot-site" && rm -rf "$D"
           git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$D"
           cd "$D"
+          # Copie sur le site : servira d'adresse de mise à jour quand le dépôt sera privé (tablettes en 0.3.39 ou plus).
+          cp "$RUNNER_TEMP/Commande-FEL-Android.apk" maj/Picom-Android.apk
           node -e "
             const fs = require('fs');
             fs.writeFileSync('maj/android.json', JSON.stringify({
@@ -98,7 +100,7 @@ jobs:
             }, null, 2) + '\n');"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add maj/android.json
+          git add maj/android.json maj/Picom-Android.apk
           git diff --cached --quiet || git commit -qm "Tablette $FEL_VERSION_NAME en ligne"
           git push --quiet origin HEAD:main
 
