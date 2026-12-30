@@ -1,5 +1,5 @@
 {
-  "version": "0.3.42",
-  "fichier": "commande-fel-0.3.42.asar",
-  "notes": "Dictée vocale refaite : beaucoup plus rapide, produits reconnus au son, et les conversations du magasin ne remplissent plus la liste"
+  "version": "0.3.43",
+  "fichier": "commande-fel-0.3.43.asar",
+  "notes": "Dictée plus rapide et plus sûre : l'écran ne montre que les produits et les quantités. « Clémentine 3/4 » devient « Clémentine Espagne/Italie »."
 }
