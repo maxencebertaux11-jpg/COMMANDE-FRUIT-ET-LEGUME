@@ -1,5 +1,5 @@
 {
-  "version": "0.3.41",
-  "fichier": "commande-fel-0.3.41.asar",
-  "notes": "Dictée comprise par une IA gratuite, avec vérification du nom des produits"
+  "version": "0.3.42",
+  "fichier": "commande-fel-0.3.42.asar",
+  "notes": "Dictée vocale refaite : beaucoup plus rapide, produits reconnus au son, et les conversations du magasin ne remplissent plus la liste"
 }
