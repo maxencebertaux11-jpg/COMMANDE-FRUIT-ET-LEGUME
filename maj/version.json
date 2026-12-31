@@ -1,5 +1,5 @@
 {
-  "version": "0.3.44",
-  "fichier": "commande-fel-0.3.44.asar",
-  "notes": "Livraison du Nouvel An : la commande du jeudi 31 décembre arrive le lundi 4 janvier. L'écran montre les colis déjà en route."
+  "version": "0.3.45",
+  "fichier": "commande-fel-0.3.45.asar",
+  "notes": "Codes B to Bio vérifiés chaque mercredi : un code changé est mis à jour tout seul, et en cas de doute Picom vous demande (onglet Codes)"
 }
